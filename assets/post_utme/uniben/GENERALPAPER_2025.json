@@ -1,0 +1,362 @@
+[
+    {
+    "questionNumber": 11,
+    "question": "Which of these is not acidic?",
+    "options": [
+      "Aluminum chloride",
+      "Zinc chloride",
+      "Copper II tetraoxosulphate(IV)",
+      "Silver chloride"
+    ],
+    "answerIndex": 3,
+    "explanation": "Null"
+  },
+  {
+    "questionNumber": 12,
+    "question": "The pH of the solution M, N, O and P are 4, 6, 8 and 10 respectively. Hence",
+    "options": [
+      "None of the solution is acidic",
+      "H of O is made neutral by adding water",
+      "The most acidic solution is P",
+      "M is the most acidic soltion"
+    ],
+    "answerIndex": 3,
+    "explanation": "Null"
+  },
+  {
+    "questionNumber": 13,
+    "question": "Which metals has the least tendency to form positive ion",
+    "options": [
+      "Iron",
+      "Aluminum",
+      "Sodium",
+      "Calcium"
+    ],
+    "answerIndex": 0,
+    "explanation": "Null"
+  },
+  {
+    "questionNumber": 14,
+    "question": "A triple bond consists of",
+    "options": [
+      "2 sigma bonds and 1 pi bond ",
+      "3 sigma bonds",
+      "3 pi bonds",
+      "1 sigma bond and 2 pi bonds"
+    ],
+    "answerIndex": 3,
+    "explanation": "Null"
+  },
+  {
+    "questionNumber": 15,
+    "question": "An optically active compound",
+    "options": [
+      "must contain at least four carbon",
+      "when in solution rotate the plane of polarized light",
+      "in solution an asymmetric carbon atom",
+      "in solution always give a negative reading in a polarimeter"
+    ],
+    "answerIndex": 1,
+    "explanation": "Null"
+  },
+  {
+    "questionNumber": 16,
+    "question": "A mixture of equal portions of two enantiomers, is best described as?",
+    "options": [
+      "epimers",
+      "aldose",
+      "racemate",
+      "optical isomers"
+    ],
+    "answerIndex": 2,
+    "explanation": "Null"
+  },
+  {
+    "questionNumber": 17,
+    "question": "A compound burns with a very sooty flame has the composition C = 92.3%, H = 7.7% and the molecular mass is 78. What is the molecular formula?",
+    "options": [
+      "$C_6H_6$",
+      "$C_3H_6$",
+      "$C_6H_12$",
+      "$C_3H_4$"
+    ],
+    "answerIndex": 0,
+    "explanation": "The molecular formula is benzene, $C_6H_6$."
+  },
+  {
+    "questionNumber": 18,
+    "question": "______ property is not associated with carbon",
+    "options": [
+      "maximum valency of four",
+      "hybridization",
+      "catenation",
+      "hydrophilicity"
+    ],
+    "answerIndex": 3,
+    "explanation": "Null"
+  },
+  {
+    "questionNumber": 19,
+    "question": "Which of the following will be IR active?",
+    "options": [
+      "$–C≡N$",
+      "$CH_2=CH_2$",
+      "O_2",
+      "$H_2$"
+    ],
+    "answerIndex": 0,
+    "explanation": "The cyanide group ($–C≡N$) is IR active due to the change in dipole moment during vibration."
+  },
+  {
+    "questionNumber": 20,
+    "question": "Azimuthal quantum number desbribes",
+    "options": [
+      "the sub-energy level in an atom",
+      "hybridization in an atom",
+      "catenation number of electrons in the outermost shell of an atom",
+      "none of the above"
+    ],
+    "answerIndex": 0,
+    "explanation": "Null"
+  },
+  {
+    "questionNumber": 21,
+    "question": "Which of the following tissues is made up of dead cells",
+    "options": [
+      "Xylem tissue",
+      "Cambium",
+      "Mesophyll",
+      "Palisade"
+    ],
+    "answerIndex": 0,
+    "explanation": "Xylem tissue is made up of dead cells."
+  },
+  {
+    "questionNumber": 22,
+    "question": "The release of useful substances from the cells of an organism is called",
+    "options": [
+      "Excretion",
+      "Evacuation",
+      "Metabolism",
+      "Secretion"
+    ],
+    "answerIndex": 3,
+    "explanation": "Secretion is the release of useful substances from the cells of an organism."
+  },
+  {
+    "questionNumber": 23,
+    "question": "Which of the following is not present in the nucleus?",
+    "options": [
+      "Chromosomes",
+      "Nucleus",
+      "Genes",
+      "Mitochondria"
+    ],
+    "answerIndex": 3,
+    "explanation": "Null"
+  },
+  {
+    "questionNumber": 24,
+    "question": "Which of the following is not a characteristic found in both the Gnetophyta and the angiosperms?",
+    "options": [
+      "their ovules contain two integuments",
+      "they produce vessel elements in their xylem",
+      "they undergo double fertilization",
+      "formation of a triploid endosperm"
+    ],
+    "answerIndex": 3,
+    "explanation": "Null"
+  },
+  {
+    "questionNumber": 25,
+    "question": "Which of the following is referred to as an usual gymnoeqzerm found in the Namibia and Massainiedes deserts of South Western Africa?",
+    "options": [
+      "Gnetum",
+      "ephedra",
+      "welwitschia",
+      "Sequoia"
+    ],
+    "answerIndex": 2,
+    "explanation": "Welwitschia is an unusual gymnosperm found in the Namibia and Maasai Mara deserts of South Western Africa."
+  },
+  {
+    "questionNumber": 26,
+    "question": "A small flattened multicellular structure that represents the independent gametophyte generation of club mosses horsetails and ferns is called a/an",
+    "options": [
+      "Prothallus",
+      "Protenema",
+      "Sori",
+      "Indusium"
+    ],
+    "answerIndex": 0,
+    "explanation": "Prothallus is the small flattened multicellular structure that represents the independent gametophyte generation of club mosses, horsetails, and ferns."
+  },
+  {
+    "questionNumber": 27,
+    "question": "Which group does not produce seeds___",
+    "options": [
+      "bryophyte",
+      "fern",
+      "gymnosperm",
+      "algae"
+    ],
+    "answerIndex": 3,
+    "explanation": "Algae are non-flowering plants that do not produce seeds."
+  },
+  {
+    "questionNumber": 28,
+    "question": "In true ferns, the gametophyte generation is represented by ",
+    "options": [
+      "Thallus",
+      "Prothallus",
+      "dorsoventrally flattened ribbon-like structure",
+      "sorus"
+    ],
+    "answerIndex": 1,
+    "explanation": "Null"
+  },
+  {
+    "questionNumber": 29,
+    "question": "Which of these pairs are inappropriate?",
+    "options": [
+      "Marsellia-Pteridophyte",
+      "Dryopteris-Pteridophyte",
+      "Salvinia-Bryophyte",
+      "Mnium-Bryophyte"
+    ],
+    "answerIndex": 2,
+    "explanation": "Null"
+  },
+  {
+    "questionNumber": 30,
+    "question": "Paraphyses are",
+    "options": [
+      "sterile absorptive structure intermixed with gametangia in most mosses",
+      "sterile absorptive and hygroscopic structures in moss capsule",
+      "sterile absorptive structures in spore of most mosses",
+      "developmental stages of most mosses"
+    ],
+    "answerIndex": 0,
+    "explanation": "Null"
+  },
+  {
+    "questionNumber": 31,
+    "question": "When an object is at infinity to the pole of a concave mirror the image is formed at",
+    "options": [
+      "principal focus, real and diminished",
+      "Centre of curvature, real and inverted",
+      "Centre of curvature, virtual and erect",
+      "Principal focus, real and erect"
+    ],
+    "answerIndex": 0,
+    "explanation": "Null"
+  },
+  {
+    "questionNumber": 32,
+    "question": "The concave mirror with focal length of 20cm forms an image Vz the side of object. Determine the object distance",
+    "options": [
+      "20cm",
+      "40cm",
+      "100cm",
+      "80cm"
+    ],
+    "answerIndex": 1,
+    "explanation": "Null"
+  },
+  {
+    "questionNumber": 33,
+    "question": "Compute the focal length of the lens which will give an erect image 20cm from the lens when the object distance from the lens is very great",
+    "options": [
+      "20cm",
+      "10cm",
+      "20m",
+      "10cm"
+    ],
+    "answerIndex": 0,
+    "explanation": "Focal length is the distance between the optical center and focus."
+  },
+  {
+    "questionNumber": 34,
+    "question": "A car moving with a speed of 90km/h was brought uniformly to rest by the application of brakes in 10s. How far did the car travel after the brakes were applied?",
+    "options": [
+      "125m",
+      "150m",
+      "250m",
+      "15km"
+    ],
+    "answerIndex": 0,
+    "explanation": "Null"
+  },
+  {
+    "questionNumber": 35,
+    "question": "Which of the following is not an example of simple harmonic motion?",
+    "options": [
+      "Oscillation of a mass attached to a spring",
+      "Oscillation of the strings of a musical instrument",
+      "Oscillation of a loaded test tube floating in water",
+      "All of the above"
+    ],
+    "answerIndex": 2,
+    "explanation": "Uniform motion in a straight line is not oscillatory."
+  },
+  {
+    "questionNumber": 36,
+    "question": "A 10m wire is made to stretch to 11.6m by the application of a force. Calculate the tensile strain.",
+    "options": [
+      "16.0",
+      "0.16",
+      "1.60",
+      "0.016"
+    ],
+    "answerIndex": 1,
+    "explanation": "Strain = extension/original length."
+  },
+  {
+    "questionNumber": 37,
+    "question": "Calculate the pressure due to water at a depth of 20m in water. Take Density of water = 1000kg/m$^3$ and acceleration due to gravity = 9.8m/s$^2$",
+    "options": [
+      "$19600N/m^2$",
+      "$196000N/m^2$",
+      "$1960N/m^2$",
+      "$196N/m^2$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pressure = $\\rho gh$."
+  },
+  {
+    "questionNumber": 38,
+    "question": "The upthrust of an object immersed in a liquid is equivalent to",
+    "options": [
+      "density x volume x accceleration",
+      "weight of the object + immersed liquid",
+      "weight of the fluid displaced",
+      "volume of the fluid displaced"
+    ],
+    "answerIndex": 2,
+    "explanation": "By Archimedes' principle, upthrust equals the weight of displaced liquid."
+  },
+  {
+    "questionNumber": 39,
+    "question": "Convert $98.6^\\circ F$ to $^\\circ C$",
+    "options": [
+      "$130.6^\\circ C$",
+      "$66.6^\\circ C$",
+      "$39^\\circ C$",
+      "$37^\\circ C$"
+    ],
+    "answerIndex": 3,
+    "explanation": "$98.6^\\circ F$ equals $37^\\circ C$."
+  },
+  {
+    "questionNumber": 40,
+    "question": "If the period of a wave is 4 sec what is the frequency of the wave?",
+    "options": [
+      "4Hz",
+      "25Hz",
+      "0.25Hz",
+      "40Hz"
+    ],
+    "answerIndex": 2,
+    "explanation": "Frequency = $\\frac{1}{\\text{period}}$."
+  }
+]

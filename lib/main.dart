@@ -94,7 +94,7 @@ class SecondPage extends StatefulWidget {
 class _MySecondPageState extends State<SecondPage> {
 /// SUBJECT & YEAR OPTIONS
   List<String> subjectOptions = ["USEOFENGLISH", "GENERALPAPER"];
-  List<String> yearOptions = ["2021", "2022", "2023", "2024", "2025", "PRACTICE"];
+  List<String> yearOptions = ["2013","2015","2018","2019","2020","2021", "2022", "2023", "2024", "2025", "PRACTICE"];
 
   /// 4 SUBJECT SLOTS (Subject + Year)
   List<Map<String, String?>> selectedSubjectsData = [
@@ -1622,7 +1622,17 @@ Widget buildContent(String text) {
 
   final regex = RegExp(r'\$(.*?)\$');
 
-  if (!regex.hasMatch(text)) {
+  /// Detect Underline (<u>...</u>)
+  final underlineRegex = RegExp(r'<u>(.*?)<\/u>');
+
+  /*if (!regex.hasMatch(text)) {
+    return Text(
+      text,
+      style: TextStyle(fontSize: 16),
+    );
+  }*/
+
+  if (!regex.hasMatch(text) && !underlineRegex.hasMatch(text)) {
     return Text(
       text,
       style: TextStyle(fontSize: 16),
@@ -1632,8 +1642,12 @@ Widget buildContent(String text) {
   List<InlineSpan> spans = [];
   int lastIndex = 0;
 
-  for (final match in regex.allMatches(text)) {
+  /// Combined regex
+  final combinedRegex = RegExp(r'\$(.*?)\$|<u>(.*?)<\/u>');
 
+  for (final match in combinedRegex.allMatches(text)) {
+
+    /// Normal text before special part
     if (match.start > lastIndex) {
       spans.add(
         TextSpan(
@@ -1643,6 +1657,8 @@ Widget buildContent(String text) {
       );
     }
 
+    /// Math part
+    if (match.group(1) != null) {
     spans.add(
       WidgetSpan(
         alignment: PlaceholderAlignment.middle,
@@ -1652,10 +1668,27 @@ Widget buildContent(String text) {
         ),
       ),
     );
+    }
+
+    /// Underline part
+    else if (match.group(2) != null) {
+
+      spans.add(
+        TextSpan(
+          text: match.group(2)!,
+          style: TextStyle(
+            color: Colors.black,
+            fontSize: 15,
+            decoration: TextDecoration.underline,
+          ),
+        ),
+      );
+    }
 
     lastIndex = match.end;
   }
-
+  
+  /// Remaining text
   if (lastIndex < text.length) {
     spans.add(
       TextSpan(

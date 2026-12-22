@@ -4,7 +4,7 @@
     "question": "The purest form of iron is",
     "options": ["Wrought iron", "steel", "Pig Iron", "nickel steel"],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "Wrought iron is the purest form of iron with a very low carbon content, making it more malleable and less brittle than other forms of iron."
   },
   {
     "questionNumber": 2,
@@ -18,56 +18,56 @@
     "question": "Hydrogen bomb is based on the principle of",
     "options": ["Nuclear fission", "nuclear fusion", "Natural radioactivity", "artificial radioactivity"],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "The hydrogen bomb, also known as a thermonuclear bomb, operates on the principle of nuclear fusion, where light atomic nuclei combine to form a heavier nucleus, releasing a tremendous amount of energy."
   },
   {
     "questionNumber": 4,
     "question": "SI unit of equivalent conductance",
     "options": ["ohm/cm", "Siemens m²/equivalent", "Siemens/equivalent", "mho/cm"],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "The SI unit of equivalent conductance is Siemens meter squared per equivalent (S·m²/equiv). It measures the ability of an electrolyte solution to conduct electricity, taking into account the concentration of ions present."
   },
   {
     "questionNumber": 5,
     "question": "Which pair of atoms has the highest electronegativity difference? Electronegativity - Ca (1.0), F (4.0), H (2.2), Na (0.93)",
     "options": ["F-F", "Ca-F", "H-F", "Na-F"],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "The electronegativity difference is calculated by subtracting the electronegativity values of the two atoms. The pair with the highest difference is Na-F, with a difference of 4.0 - 0.93 = 3.07."
   },
   {
     "questionNumber": 6,
     "question": "Brass gets discoloured in air because of the presence of which of the following gases in air?",
     "options": ["Hydrogen sulphide", "Oxygen", "Nitrogen", "Carbon dioxide"],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "Brass, an alloy of copper and zinc, gets discoloured in air due to the presence of hydrogen sulphide (H2S) gas. This gas reacts with the copper in brass to form copper sulphide, which appears as a dark tarnish on the surface."
   },
   {
     "questionNumber": 7,
     "question": "What is the structure of IF7?",
     "options": ["Triagonal bipyramid", "Pentagonal bipyramid", "Square pyramid", "tetrahedral"],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "IF7 has a pentagonal bipyramid structure. This means that the iodine atom is at the center, with five fluorine atoms arranged in a pentagonal plane around it, and two additional fluorine atoms positioned above and below this plane."
   },
   {
     "questionNumber": 8,
-    "question": "What is the IUPAC name for $H_3C–C≡C–H$?",
+    "question": "What is the IUPAC name for $H_3C-C≡C-H$?",
     "options": ["Acetylene", "Methyl acetylene", "Butanol", "Decanoic Acid"],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "The IUPAC name for $H_3C-C≡C-H$ is Methyl acetylene. It consists of a methyl group ($CH_3$) attached to an acetylene group ($C≡C$), indicating the presence of a triple bond between two carbon atoms."
   },
   {
     "questionNumber": 9,
     "question": "Name the Scientist who stated that matter can be converted into energy",
     "options": ["Boyle", "Lavoisier", "Avogadro", "Einstein"],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Einstein stated that matter can be converted into energy, as expressed in his famous equation E=mc²."
   },
   {
     "questionNumber": 10,
     "question": "The working principle of a washing machine is",
     "options": ["Reverse osmosis", "Diffusion", "Centrifugation", "Dialysis"],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "The working principle of a washing machine is centrifugation, which uses rotational motion to separate water from clothes."
   },
 
   {
@@ -75,7 +75,7 @@
     "question": "Nuclear sizes are expressed in a unit named",
     "options": ["Fermi", "Angstrom", "Newton", "Tesla"],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "Nuclear sizes are expressed in a unit named Fermi, which is equal to 10^-15 meters. It is used to measure the size of atomic nuclei."
   },
   {
     "questionNumber": 12,
@@ -89,14 +89,14 @@
     "question": "An air bubble in water will act like a",
     "options": ["convex lens", "convex mirror", "concave lens", "concave mirror"],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "An air bubble in water will act like a concave lens. This is because the air bubble has a lower refractive index than water, causing light rays to diverge as they pass through the bubble, similar to how a concave lens behaves."
   },
   {
     "questionNumber": 14,
     "question": "Brightness of bulb depends on voltage or current?",
     "options": ["Current", "Voltage", "Both A & B", "None"],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "Brightness of a bulb depends on both voltage and current. The power consumed by the bulb, which determines its brightness, is given by the formula P = V * I, where P is power, V is voltage, and I is current. Therefore, both factors contribute to the brightness of the bulb."
   },
   {
     "questionNumber": 15,
@@ -110,21 +110,21 @@
     "question": "Sound following a flash of lightning is called",
     "options": ["Stoning", "Bolting", "Thunder", "Cloud clash"],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "Sound following a flash of lightning is called Thunder. It is the sound produced by the rapid expansion of air surrounding the path of a lightning bolt."
   },
   {
     "questionNumber": 17,
     "question": "The rate of change of linear momentum of a body falling freely under gravity is equal to its",
     "options": ["Kinetic Energy", "Weight", "Potential Energy", "Impulse"],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "The rate of change of linear momentum of a body falling freely under gravity is equal to its weight. This is because the force acting on the body due to gravity (its weight) causes a change in its momentum over time."
   },
   {
     "questionNumber": 18,
     "question": "Which liquid is the most viscous",
     "options": ["Water", "Diesel", "Milk", "Oil"],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Viscosity is a measure of a fluid's resistance to flow. Among the options provided, oil is the most viscous liquid. It has a higher viscosity compared to water, diesel, and milk, meaning it flows more slowly and resists motion more than the other liquids."
   },
   {
     "questionNumber": 19,
@@ -136,21 +136,21 @@
       "Do not produce chemical reactions in the solution"
     ],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "Ultrasonic waves are used for stirring liquid solutions because they can produce perfectly homogeneous solutions. The high-frequency vibrations of ultrasonic waves create cavitation bubbles in the liquid, which collapse and generate intense mixing, leading to uniform distribution of solutes throughout the solution."
   },
   {
     "questionNumber": 20,
     "question": "Damage to hearing is caused by sounds which exceed",
     "options": ["70 decibels", "80 decibels", "100 decibels", "120 decibels"],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Damage to hearing is caused by sounds which exceed 120 decibels. Prolonged exposure to sounds at or above this level can lead to permanent hearing loss or damage to the auditory system."
   },
   {
     "questionNumber": 21,
     "question": "The enzyme that is necessary to bring about clotting of blood is",
     "options": ["Peptidase", "amylase", "Lipase", "thrombokinase"],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "The enzyme that is necessary to bring about clotting of blood is thrombokinase. Thrombokinase, also known as thromboplastin, plays a crucial role in the blood coagulation process by converting prothrombin into thrombin, which then leads to the formation of a blood clot."
   },
   {
     "questionNumber": 22,
@@ -162,35 +162,35 @@
       "Onion, coriander and lime"
     ],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "Vegetative propagation is a form of asexual reproduction in plants where new plants are produced from the vegetative parts of the parent plant, such as stems, roots, or leaves. Among the options provided, sugarcane, potato, and banana are all crop plants that are commonly propagated vegetatively. Sugarcane is propagated through stem cuttings, potatoes through tubers, and bananas through suckers or shoots."
   },
   {
     "questionNumber": 23,
     "question": "An area of dead myocardial tissue is called",
     "options": ["An infarct", "stenosis", "An induration", "hypertrophy"],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "An infarct is an area of dead myocardial tissue caused by a lack of blood supply, typically due to a blocked coronary artery."
   },
   {
     "questionNumber": 24,
     "question": "Succus Entericus is secreted by",
     "options": ["Auerbach's plexus", "Peyers patches", "Brunner's glands", "Crypts of Lieberkuhn"],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Succus Entericus is secreted by the Crypts of Lieberkuhn."
   },
   {
     "questionNumber": 25,
     "question": "What holds the sides of the DNA ladder together?",
     "options": ["Polar covalent bonds", "Ionic bonds", "Metallic bonds", "Covalent bonds"],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "The sides of the DNA ladder are held together by covalent bonds between the phosphate groups and the deoxyribose sugars."
   },
   {
     "questionNumber": 26,
     "question": "The Vitamin required for the synthesis of nucleic acid is",
     "options": ["Tocoferorl", "Folic acid", "Cyanocobalamine", "Riboflavin"],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "Folic acid is required for the synthesis of nucleic acids."
   },
   {
     "questionNumber": 27,
@@ -202,62 +202,62 @@
       "Water molecules from dipeptide hydrolysis"
     ],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "Excretion is best described as the removal of metabolic wastes from a cell."
   },
   {
     "questionNumber": 28,
     "question": "Which of the following is an Abiotic factor?",
     "options": ["Plants", "Water", "Consumers", "Animals"],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "Abiotic factors are non-living chemical and physical components of the environment that affect living organisms and the functioning of ecosystems. Water is an example of an abiotic factor, as it is a non-living element that influences the survival and growth of plants and animals."
   },
   {
     "questionNumber": 29,
     "question": "Plants growing in sunlight are called",
     "options": ["Sciophytes", "xerophytes", "Heliophytes", "hydrophytes"],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "Plants growing in sunlight are called Heliophytes. These plants are adapted to thrive in environments with abundant sunlight, often having features such as thick leaves, sunken stomata, and a high photosynthetic capacity to maximize energy capture from the sun."
   },
   {
     "questionNumber": 30,
     "question": "A number of cats got together and decided to kill between them 999919 rats. Every cat killed an equal number of rats. Each cat killed more rats than there were cats. How many rats do you think that each cat killed?",
     "options": ["1009", "991", "2000", "1000"],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "Let the number of cats be n. Each cat killed an equal number of rats, say k. Therefore, we have the equation:n * k = 999919 *"
   },
   {
     "questionNumber": 31,
     "question": "A and B invest in a business in the ratio $3 : 2$. If $5%$ of the total profit goes to charity and A's share is $₦855$, the total profit is",
     "options": ["500", "1000", "1500", "2000"],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "Let the total profit be P. Since 5% of the total profit goes to charity, A and B share 95% of the profit. A's share is 3/5 of the remaining profit after charity. Therefore, we can set up the equation: (3/5) * (0.95 * P) = 855. Solving for P gives us P = 1500."
   },
   {
     "questionNumber": 32,
     "question": "In an election between two candidates, one got $55%$ of the total valid votes, $20%$ of the votes were invalid. If the total number of votes was 7500, the number of valid votes that the other candidate got, was",
     "options": ["2500", "2700", "2900", "3100"],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "To find the number of valid votes, we first calculate the total valid votes by subtracting the invalid votes from the total votes. Since 20% of the votes were invalid, 80% of the votes were valid. Therefore, the number of valid votes is 0.8 * 7500 = 6000. The first candidate received 55% of the valid votes, which is 0.55 * 6000 = 3300. The other candidate received the remaining valid votes, which is 6000 - 3300 = 2700."
   },
   {
     "questionNumber": 33,
     "question": "A student multiplied a number by $3/5$ instead of $5/3$, what is the percentage error in the calculation?",
     "options": ["$54%$", "$64%$", "$74%$", "$84%$"],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "To find the percentage error, we first determine the correct value and the incorrect value. Let the original number be x. The correct multiplication should be x * (5/3), while the student multiplied by (3/5). The incorrect value is (3/5)x, and the correct value is (5/3)x. The percentage error is calculated as: Percentage Error = |(Correct Value - Incorrect Value) / Correct Value| * 100 = |((5/3)x - (3/5)x) / (5/3)x| * 100 = |(25/15 - 9/15)x / (5/3)x| * 100 = |(16/15)x /(5/3)x| * 100 = |(16/15) * (3/5)| * 100 = |(48/75)| * 100 = 64%. Therefore, the percentage error in the calculation is 64%."
   },
   {
     "questionNumber": 34,
     "question": "The distance light travels in one year is approximately $5,870,000,000,000$ miles. The distance light travels in 100 years is",
     "options": ["$587 X 10^8 miles$", "$587 X 10^{10} miles$", "$587 X 10^{-10} miles$", "$587 X 10^{12} miles$"],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "The distance light travels in one year is approximately $5,870,000,000,000$ miles. To find the distance light travels in 100 years, we multiply this distance by 100: $5,870,000,000,000 \times 100 = 587,000,000,000,000$ miles. This can be expressed in scientific notation as $587 \times 10^{12}$ miles."
   },
   {
     "questionNumber": 35,
     "question": "If Ican ride at a rate of $5m/s$, how long will it take me to cover a distance of $12km$? at the same rate",
     "options": ["$30$min", "$36$min", "$38$min", "$40$min"],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "To calculate the time it takes to cover a distance of 12 km at a speed of 5 m/s, we first convert the distance from kilometers to meters: 12 km = 12,000 meters. The formula for time is: Time = Distance / Speed. Therefore, Time = 12,000 meters / 5 m/s = 2,400 seconds. To convert seconds into minutes, we divide by 60: 2,400 seconds / 60 = 40 minutes. Thus, it will take 40 minutes to cover the distance at the same rate."
   }
 ]

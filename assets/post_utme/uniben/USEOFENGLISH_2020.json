@@ -1,0 +1,182 @@
+[
+  {
+    "questionNumber": 1,
+    "question": "Choose the word or group of words that is most nearly opposite in meaning to the underlined words.\nThere is doubt that <u>pride</u> is less desirable a quality than _______",
+    "options": [
+      "Arrogance",
+      "Honesty",
+      "Efficiency",
+      "Humility"
+    ],
+    "answerIndex": 3,
+    "explanation": "The underlined word is 'pride'. Its direct antonym (opposite in meaning) is 'humility'."
+  },
+  {
+    "questionNumber": 2,
+    "question": "Choose the word or group of words that is most nearly opposite in meaning to the underlined words.\nFew people prefer the <u>rural</u> to the urban areas.",
+    "options": [
+      "Modern",
+      "Urban",
+      "Pastoral",
+      "Rustic"
+    ],
+    "answerIndex": 1,
+    "explanation": "The underlined word is 'rural'. The standard opposite of rural is 'urban'."
+  },
+  {
+    "questionNumber": 3,
+    "question": "Choose the word or group of words that is most nearly opposite in meaning to the underlined words.\nDan is quite <u>refined</u> in his manners but his colleague rather _______",
+    "options": [
+      "Arrogant",
+      "Crude",
+      "Cultured",
+      "Unskillful"
+    ],
+    "answerIndex": 1,
+    "explanation": "The underlined word is 'refined'. The opposite of a refined manner is a 'crude' manner."
+  },
+  {
+    "questionNumber": 4,
+    "question": "Choose the word or group of words that is most nearly opposite in meaning to the underlined words.\nInstead of helping to <u>preserved</u> our culture the youth engage in activities that _______ it",
+    "options": [
+      "Denounce",
+      "Alter",
+      "Conserve",
+      "Destroy"
+    ],
+    "answerIndex": 3,
+    "explanation": "The underlined word is 'preserved'. The opposite actions of preserving something is to 'destroy' it."
+  },
+  {
+    "questionNumber": 5,
+    "question": "Choose the word or group of words that is most nearly opposite in meaning to the underlined words.\nWe should regard donations as _______ and not <u>compulsory</u>.",
+    "options": [
+      "Mandatory",
+      "Necessary",
+      "voluntary",
+      "Destroy"
+    ],
+    "answerIndex": 2,
+    "explanation": "The underlined word is 'compulsory'. The opposite of compulsory (forced/required) is 'voluntary'. Note: option d is a misprint in the text page layout."
+  },
+  {
+    "questionNumber": 6,
+    "question": "Choose the word or group of words that is most nearly opposite in meaning to the underlined words.\nThe <u>affluence</u> of the politicians contrast with the _______ of the masses.",
+    "options": [
+      "Poverty",
+      "Paucity",
+      "Misery",
+      "Suffering"
+    ],
+    "answerIndex": 0,
+    "explanation": "The underlined word is 'affluence' (wealth). Its direct structural antonym is 'poverty'."
+  },
+  {
+    "questionNumber": 7,
+    "question": "Choose the word or group of words that is most nearly opposite in meaning to the underlined words.\nThe importation of rice is <u>permitted</u> while that of wheat is _______",
+    "options": [
+      "Allowed",
+      "Suspended",
+      "Inhibited",
+      "Prohibited"
+    ],
+    "answerIndex": 3,
+    "explanation": "The underlined word is 'permitted'. The formal legislative opposite of permitted is 'prohibited'."
+  },
+  {
+    "questionNumber": 8,
+    "question": "Choose the word or group of words that is most nearly opposite in meaning to the underlined words.\nThe goal scored in the second half of the match lifted the team from <u>agony</u> of defeat to the _______ of victory",
+    "options": [
+      "Allowed",
+      "Celebration",
+      "Ceremony",
+      "Ecstasy"
+    ],
+    "answerIndex": 3,
+    "explanation": "The underlined word is 'agony'. The direct paired emotional opposite is 'ecstasy'."
+  },
+  {
+    "questionNumber": 9,
+    "question": "Choose the word or group of words that is most nearly opposite in meaning to the underlined words.\nOne species of the animal has gone into <u>extinction</u> while the other is still in _______",
+    "options": [
+      "Antiquity",
+      "Oblivion",
+      "Existence",
+      "Irrelevance"
+    ],
+    "answerIndex": 2,
+    "explanation": "The underlined word is 'extinction'. The status opposite to being extinct is being in 'existence'."
+  },
+  {
+    "questionNumber": 10,
+    "question": "Choose the word or group of words that is most nearly opposite in meaning to the underlined words.\nThe council <u>ratified</u> the controversial recommendation which we thought would be _______",
+    "options": [
+      "Refuted",
+      "Rejected",
+      "Authenticated",
+      "Corroborated"
+    ],
+    "answerIndex": 1,
+    "explanation": "The underlined word is 'ratified' (officially approved/passed). Its functional opposite in council decisions is 'rejected'."
+  },
+  {
+    "questionNumber": 11,
+    "question": "Choose the option that best conveys the meanings of the underlined portion in each of the following sentences\nAs he was a <u>gullible</u>, his followers took advantage of him.",
+    "options": [
+      "He was weak and unable to enforce his authority",
+      "He was partial and unrail in dispensing justice",
+      "He was simple minded to a fault",
+      "He was slow to act"
+    ],
+    "answerIndex": 2,
+    "explanation": "'Gullible' means easily deceived, trusting, or simple-minded to a fault."
+  },
+  {
+    "questionNumber": 12,
+    "question": "Choose the option that best conveys the meanings of the underlined portion in each of the following sentences\nHe spoke with his <u>hearth in his mouth</u>.",
+    "options": [
+      "Courageously",
+      "With such unusual cowardice",
+      "Without of confusion in his speech",
+      "With fright and action"
+    ],
+    "answerIndex": 3,
+    "explanation": "The idiom 'heart in one's mouth' (misprinted as hearth) means to be extremely frightened, anxious, or filled with apprehensive fear."
+  },
+  {
+    "questionNumber": 13,
+    "question": "Choose the option that best conveys the meanings of the underlined portion in each of the following sentences\nThe <u>leader</u> in today's issue of Punch Newspaper focuses in inflation",
+    "options": [
+      "President",
+      "Headline",
+      "Editorial",
+      "Columnist"
+    ],
+    "answerIndex": 2,
+    "explanation": "In print journalism, 'the leader' or 'leading article' refers explicitly to the main editorially driven opinion piece written by the publication's editorial board (the Editorial)."
+  },
+  {
+    "questionNumber": 14,
+    "question": "Choose the option that best conveys the meanings of the underlined portion in each of the following sentences\nAll his plans <u>fell through</u>",
+    "options": [
+      "Failed",
+      "Were accomplished",
+      "Fell",
+      "Had to be reviewed"
+    ],
+    "answerIndex": 0,
+    "explanation": "The phrasal verb text contains a contextual typo for 'plans'. To 'fall through' means to fail or come to nothing."
+  },
+  {
+    "questionNumber": 15,
+    "question": "Choose the option that best conveys the meanings of the underlined portion in each of the following sentences\nHe <u>stared</u> at her",
+    "options": [
+      "Glanced",
+      "Peeped",
+      "Looked",
+      "Gazed"
+    ],
+    "answerIndex": 3,
+    "explanation": "To 'stare' means to look fixedly and intently with wide-open eyes, which is closest in baseline meaning to 'gazed'."
+  }
+]

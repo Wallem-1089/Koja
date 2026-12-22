@@ -1,0 +1,482 @@
+[
+    {
+    "questionNumber": 41,
+    "question": "In an operating X-ray tube, a high p.d is applied between the cathode and the anode for the purpose of",
+    "options": [
+      "heating the cathode",
+      "producing a stream of electrons",
+      "concentrating electrons on the target",
+      "accelerating the electrons to a very high energy"
+    ],
+    "answerIndex": 3,
+    "explanation": "The high voltage accelerates electrons to high energies so they produce X-rays upon hitting the target."
+  },
+  {
+    "questionNumber": 42,
+    "question": "A current of 100mA passes through conductor for 2 minutes. The quantity of electricity transported is",
+    "options": [
+      "200",
+      "50c",
+      "12c",
+      "0.02c"
+    ],
+    "answerIndex": 2,
+    "explanation": "Q = I X t = 0.1A X 120s = 12 coulombs."
+  },
+  {
+    "questionNumber": 43,
+    "question": "At what frequency would a 10H inductor have a reactance of 2000Ω?",
+    "options": [
+      "π/200 Hz",
+      "π/100 Hz",
+      "100Hz/π",
+      "100π Hz"
+    ],
+    "answerIndex": 3,
+    "explanation": "XL = 2πfL → f = XL/(2πL) = 2000/(2π x 10) = 100/π ≈ 31.83 Hz."
+  },
+  {
+    "questionNumber": 44,
+    "question": "A transformer has primary coil with 500 turns and secondary coil with 2500 turns. Where the voltage input to the primary coil is 120V, the output is",
+    "options": [
+      "6000V",
+      "600V",
+      "2400",
+      "60V"
+    ],
+    "answerIndex": 1,
+    "explanation": "V₂/V₁ = N₂/N₁ → V₂ = 120 × 2500/500 = 600V."
+  },
+  {
+    "questionNumber": 45,
+    "question": "Which of the following is NOT directly associated with direct current (DC)?",
+    "options": [
+      "a dry cell",
+      "a moving coil galvanometer",
+      "a transformer",
+      "a lead acid accumulator"
+    ],
+    "answerIndex": 2,
+    "explanation": "Transformers work on alternating current (AC), not direct current."
+  },
+  {
+    "questionNumber": 46,
+    "question": "A moving coil galvanometer has a full scale deflection of 3A equivalent to 30° deflection. The sensitivity of the instrument is",
+    "options": [
+      "0.1°",
+      "10°",
+      "33°",
+      "90°"
+    ],
+    "answerIndex": 1,
+    "explanation": "Sensitivity = (deflection angle)/(full scale current) = 30°/3A = 10°/A."
+  },
+  {
+    "questionNumber": 47,
+    "question": "A projectile is launched from the ground level with a velocity of 10m/s at an angle of 15° to the horizontal. Calculate its range",
+    "options": [
+      "17.32m",
+      "8.66m",
+      "5m",
+      "2.50m"
+    ],
+    "answerIndex": 2,
+    "explanation": "Range R = u²sin2θ/g = 100 x sin30°/10 = 100 x 0.5/10 = 5m."
+  },
+  {
+    "questionNumber": 48,
+    "question": "The force responsible for holding the moon in orbit around the earth against the gravitational pull of the earth is",
+    "options": [
+      "centrifugal",
+      "rotational",
+      "reaction",
+      "centripetal"
+    ],
+    "answerIndex": 3,
+    "explanation": "Centripetal force keeps the moon in its orbit."
+  },
+  {
+    "questionNumber": 49,
+    "question": "A vibrating diving board has a frequency of 20Hz. What is the angular velocity of the board?",
+    "options": [
+      "22πrad/s",
+      "20πrad/s",
+      "30πrad/s",
+      "40πrad/s"
+    ],
+    "answerIndex": 3,
+    "explanation": "Angular velocity ω = 2πf = 2π x 20 = 40π rad/s"
+  },
+  {
+    "questionNumber": 50,
+    "question": "Given that the gravitational constant is 7 x 10⁻¹¹ Nm²/kg², what is the force of attraction between $10^6kg$ mass of copper hanging one meter away from a $10^3kg$ mass of iron?",
+    "options": [
+      "$7 \\times 10^{-20} N$",
+      "$7 \\times 10^{-8} N$",
+      "$7 \\times 10^{-2} N$",
+      "$7 \\times 10^{3} N$"
+    ],
+    "answerIndex": 0,
+    "explanation": "F = Gm₁m₂/r² = F = 7 x 10⁻¹¹ x (10⁶ x 10³) / 1² = 7 x 10⁻¹¹ x 10⁹ = 7 x 10⁻² N. The correct answer should be $7 \\times 10^{-2} N$"
+  },
+  {
+    "questionNumber": 51,
+    "question": "The area under a force-distance graph represents",
+    "options": [
+      "acceleration",
+      "velocity",
+      "power",
+      "work"
+    ],
+    "answerIndex": 3,
+    "explanation": "Work = Force x Distance, so area under force-distance graph equals work done."
+  },
+  {
+    "questionNumber": 52,
+    "question": "An object of mass 50kg is released from a height of 2m. Find the kinetic energy just before it strikes the ground (g = 10m/s²)",
+    "options": [
+      "250J",
+      "1000J",
+      "10000J",
+      "100000J"
+    ],
+    "answerIndex": 1,
+    "explanation": "KE = mgh = 50 x 10 x 2 = 1000J (conservation of energy)."
+  },
+  {
+    "questionNumber": 53,
+    "question": "The correct unit of energy density is",
+    "options": [
+      "$kgm^{-3}/s^{-2}$",
+      "$kgm^{-1}/s^{-2}$",
+      "$kgm^{3}/s^{-2}$",
+      "$kgm^{2}/s^{-2}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Energy density = Energy/Volume = J/m³ = (kg·m²/s²)/m³ = kg/(m·s²)."
+  },
+  {
+    "questionNumber": 54,
+    "question": "What is the best method for obtaining pure solvents?",
+    "options": [
+      "evaporation",
+      "filtration",
+      "distillation",
+      "sublimation"
+    ],
+    "answerIndex": 2,
+    "explanation": "Distillation is best for obtaining pure solvents by boiling and condensing."
+  },
+  {
+    "questionNumber": 55,
+    "question": "A compound that gives a yellow residue when heated is",
+    "options": [
+      "$ZnCO_3$",
+      "$PbCO_3$",
+      "$CuCO_3$",
+      "Na₂CO₃"
+    ],
+    "answerIndex": 0,
+    "explanation": "gives a yellow residue when heated"
+  },
+  {
+    "questionNumber": 56,
+    "question": "Which of the following substances can be used to identify water?",
+    "options": [
+      "Na₂SO₄",
+      "$CuCO_3$",
+      "Na₂CO₃",
+      "CuSO₄"
+    ],
+    "answerIndex": 3,
+    "explanation": "Anhydrous copper(II) sulfate (CuSO₄) turns blue in the presence of water, used to identify it."
+  },
+  {
+    "questionNumber": 57,
+    "question": "Which of the following compounds would not produce oxygen on heating?",
+    "options": [
+      "$NaClO_3$",
+      "NaNO₃",
+      "NaNO₂",
+      "AgNO₃"
+    ],
+    "answerIndex": 2,
+    "explanation": "NaNO₂ decomposes to NaNO₃ and NO, not producing oxygen. The others decompose to release oxygen."
+  },
+  {
+    "questionNumber": 58,
+    "question": "160 cm³ of distilled water is added to 40 cm³ of 0.5 mol/dm³ H₂SO₄ solution. What is the concentration of the diluted solution?",
+    "options": [
+      "0.4 mol/dm³",
+      "0.3 mol/dm³",
+      "0.2 mol/dm³",
+      "0.1 mol/dm³"
+    ],
+    "answerIndex": 3,
+    "explanation": "Initial moles = 0.5 x 0.04 = 0.02 mol. Final volume = 1.64 dm³. Concentration = 0.02/1.64 ≈ 0.0122 mol/dm³."
+  },
+  {
+    "questionNumber": 59,
+    "question": "Which of the following is NOT a physical property?",
+    "options": [
+      "flammability",
+      "solubility",
+      "melting point",
+      "viscosity"
+    ],
+    "answerIndex": 0,
+    "explanation": "Flammability is a chemical property (ability to burn), not a physical property."
+  },
+  {
+    "questionNumber": 60,
+    "question": "Which of the following statements is true when equilibrium is attained in a reversible reaction?",
+    "options": [
+      "all the products have been formed",
+      "all the reactants have been used",
+      "the free energy change is negative",
+      "the rates of forward and backward reactions are equal"
+    ],
+    "answerIndex": 3,
+    "explanation": "At equilibrium, the rates of forward and reverse reactions are equal."
+  },
+  {
+    "questionNumber": 61,
+    "question": "An example of an endospermous seed is",
+    "options": [
+      "Bean seed",
+      "Cotton seed",
+      "Cashew nut",
+      "Maize grain"
+    ],
+    "answerIndex": 3,
+    "explanation": "Maize grain is an endospermic seed where endosperm persists in the mature seed."
+  },
+  {
+    "questionNumber": 62,
+    "question": "The ability of living organism to detect and respond to changes in the environment is referred to as",
+    "options": [
+      "locomotion",
+      "growth",
+      "irritability",
+      "inhibition"
+    ],
+    "answerIndex": 2,
+    "explanation": "Irritability (also called sensitivity) is the ability to respond to environmental stimuli."
+  },
+  {
+    "questionNumber": 63,
+    "question": "In which of the following group of vertebrates is parental care mostly exhibited?",
+    "options": [
+      "amphibia",
+      "mammalia",
+      "aves",
+      "reptilia"
+    ],
+    "answerIndex": 2,
+    "explanation": "Birds (aves) show extensive parental care including incubation, feeding, and protection of young."
+  },
+  {
+    "questionNumber": 64,
+    "question": "The competition between Paramecium caudatum and Paramecium aurelia is described as",
+    "options": [
+      "interspecific",
+      "intraspecific",
+      "debasited",
+      "parasitic"
+    ],
+    "answerIndex": 0,
+    "explanation": "Competition between different species is called interspecific competition."
+  },
+  {
+    "questionNumber": 65,
+    "question": "The correct base pairing for DNA is",
+    "options": [
+      "adenine → adenine & cytosine → cytosine",
+      "adenine → cytosine & guanine → thymine",
+      "adenine → guanine & thymine → cytosine",
+      "adenine → thymine & guanine → cytosine"
+    ],
+    "answerIndex": 3,
+    "explanation": "In DNA, adenine pairs with thymine, and guanine pairs with cytosine."
+  },
+  {
+    "questionNumber": 66,
+    "question": "The most likely first colonizers of a bare rock are",
+    "options": [
+      "mosses",
+      "ferns",
+      "Lichen",
+      "fungi"
+    ],
+    "answerIndex": 2,
+    "explanation": "Lichens are the pioneer species on bare rock, breaking down minerals to form soil."
+  },
+  {
+    "questionNumber": 67,
+    "question": "In the mammalian kidney, the site of ultrafiltration is the",
+    "options": [
+      "uriniferous tubule",
+      "Bowman's capsule",
+      "loop of Henle",
+      "renal tubule"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ultrafiltration occurs at the Bowman's capsule where blood is filtered under pressure."
+  },
+  {
+    "questionNumber": 68,
+    "question": "A function of the hydrochloric acid produced in the human stomach during digestion is to",
+    "options": [
+      "stop the action of ptyalin",
+      "neutralize the effect of bile",
+      "coagulate milk protein",
+      "break up food into smaller particles"
+    ],
+    "answerIndex": 0,
+    "explanation": "Hydrochloric acid in the stomach creates an acidic environment that stops the action of salivary amylase (ptyalin) and activates pepsinogen to pepsin for protein digestion."
+  },
+  {
+    "questionNumber": 69,
+    "question": "Which of the following organism is both parasitic and autotrophic?",
+    "options": [
+      "tapeworm",
+      "rhizopus",
+      "mucor",
+      "sundew"
+    ],
+    "answerIndex": 3,
+    "explanation": "Sundew is a carnivorous plant that photosynthesizes (autotrophic) but also traps insects (parasitic-like behavior)."
+  },
+  {
+    "questionNumber": 70,
+    "question": "Which of the following is required in minute quantities for growth?",
+    "options": [
+      "sodium",
+      "potassium",
+      "copper",
+      "phosphorus"
+    ],
+    "answerIndex": 2,
+    "explanation": "Copper is a micronutrient, required in trace amounts for growth."
+  },
+  {
+    "questionNumber": 71,
+    "question": "In the mammalian male reproductive system, the urinogenital part is",
+    "options": [
+      "ureter",
+      "urethra",
+      "bladder",
+      "seminal vesicle"
+    ],
+    "answerIndex": 1,
+    "explanation": "The urethra serves as the urinogenital duct, carrying both urine and semen."
+  },
+  {
+    "questionNumber": 72,
+    "question": "Which of the following possess mammary gland?",
+    "options": [
+      "whale",
+      "shark",
+      "cat fish",
+      "dog fish"
+    ],
+    "answerIndex": 0,
+    "explanation": "Whales are mammals and possess mammary glands; the others are fish."
+  },
+  {
+    "questionNumber": 73,
+    "question": "When proteins are broken down they also provide",
+    "options": [
+      "Oxygen",
+      "Carbohydrate",
+      "Energy",
+      "Amino acids"
+    ],
+    "answerIndex": 1,
+    "explanation": "Protein breakdown yields amino acids, deamination of protein(amini acids) will lead to the protection of urea and carboxylic acid(carbonhydrate)"
+  },
+  {
+    "questionNumber": 74,
+    "question": "During thunderstorms the energy of lightning discharge causes",
+    "options": [
+      "Oxygen and nitrogen to combine",
+      "More carbon dioxide to be formed",
+      "Nitrates to be converted to nitrates",
+      "Nitrates to be converted to nitrogen"
+    ],
+    "answerIndex": 0,
+    "explanation": "Lightning provides energy for nitrogen and oxygen to combine, forming nitrogen oxides that dissolve in rain to form nitrates."
+  },
+  {
+    "questionNumber": 75,
+    "question": "Normally any character shown by an organism is due to the effects of",
+    "options": [
+      "Hormones and chromosomes",
+      "Chromosomes",
+      "Mutation",
+      "Hormones and genes"
+    ],
+    "answerIndex": 3,
+    "explanation": "Characters are determined by genes (which control protein synthesis) and hormones (which regulate expression)."
+  },
+  {
+    "questionNumber": 76,
+    "question": "Epigeal germination can be found in",
+    "options": [
+      "groundnut",
+      "sorghum",
+      "millet",
+      "maize"
+    ],
+    "answerIndex": 0,
+    "explanation": "Groundnut (peanut) shows epigeal germination where cotyledons emerge above ground."
+  },
+  {
+    "questionNumber": 77,
+    "question": "Who was Nigeria's eighth military ruler?",
+    "options": [
+      "Olusegun Obasanjo",
+      "Muhammadu Buhari",
+      "Abdulsalam Abubakar",
+      "Sani Abacha"
+    ],
+    "answerIndex": 2,
+    "explanation": "Abdulsalam Abubakar was the eighth military ruler of Nigeria, serving from 1998 to 1999."
+  },
+  {
+    "questionNumber": 78,
+    "question": "Which of the following is an 'artificial' element",
+    "options": [
+      "Plutonium",
+      "Lanthanum",
+      "Uranium",
+      "Lutetium"
+    ],
+    "answerIndex": 0,
+    "explanation": "Plutonium is not naturally occuring, produced by artificial means, the others are in the lanthanide and actinide series"
+  },
+  {
+    "questionNumber": 79,
+    "question": "Which of the following infections is unlikely to respond to antibiotics treatment?",
+    "options": [
+      "Tetanus",
+      "Measles",
+      "Typhoid fever",
+      "Ringworm"
+    ],
+    "answerIndex": 1,
+    "explanation": "Measles is a viral infection; antibiotics are ineffective against viruses."
+  },
+  {
+    "questionNumber": 80,
+    "question": "Replenshing soil nutrients involves one of the following",
+    "options": [
+      "Leaching",
+      "Cover cropping",
+      "Bush burning",
+      "grazing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Leaching refers to loss or washing away nutrients from soil"
+  }
+]

@@ -1,0 +1,422 @@
+[ 
+  {
+    "questionNumber": 16,
+    "question": "By means of filtration, one component can be obtained pure from an aqueous mixture of sodium chloride and?",
+    "options": [
+      "potassium nitrate",
+      "sand",
+      "lead nitrate",
+      "sugar (glucose)"
+    ],
+    "answerIndex": 1,
+    "explanation": "Filtration separates an insoluble solid from a liquid. Sand is insoluble; sodium chloride dissolves, so sand can be filtered out."
+  },
+  {
+    "questionNumber": 17,
+    "question": "One of the following techniques can be used to show that chlorophyll pigment is a mixture of chemical compounds and not a single coloured compound",
+    "options": [
+      "crystallization",
+      "hydrolysis",
+      "sublimation",
+      "chromatography"
+    ],
+    "answerIndex": 3,
+    "explanation": "Chromatography separates mixtures into individual components, showing chlorophyll is a mixture of pigments."
+  },
+  {
+    "questionNumber": 18,
+    "question": "Which of the following statements is true when the potassium atom forms its ion?",
+    "options": [
+      "It gains one electron and became neutral",
+      "Its atomic number decreases",
+      "It achieves electronic configuration",
+      "It loses one proton"
+    ],
+    "answerIndex": 2,
+    "explanation": "Potassium loses one electron to achieve the electron configuration of argon (a noble gas)."
+  },
+  {
+    "questionNumber": 19,
+    "question": "The empirical formula of an oxide of nitrogen containing 30.4% of nitrogen (N = 14.0, O = 16.0)",
+    "options": [
+      "N₂O₂",
+      "NO",
+      "NO₂",
+      "N₂O"
+    ],
+    "answerIndex": 2,
+    "explanation": "Assume 100g: N=30.4g (2.17 mol), O=69.6g (4.35 mol). Ratio N:O = 1:2 → NO₂. Wait recalc: 30.4/14=2.171, 69.6/16=4.35, divide by 2.171 = 1:2 → NO₂."
+  },
+  {
+    "questionNumber": 20,
+    "question": "The boiling point of water is higher than that of methanol because",
+    "options": [
+      "water is an oxide while methanol is an alcohol",
+      "inter-molecular forces in water are stronger than those in methanol",
+      "water is an inorganic compound while methanol is organic",
+      "water is an ionic compound while methanol is a covalent compound"
+    ],
+    "answerIndex": 1,
+    "explanation": "Water has extensive hydrogen bonding; methanol has weaker hydrogen bonding."
+  },
+  {
+    "questionNumber": 21,
+    "question": "Which of the following statement is NOT true of electrovalent compounds?",
+    "options": [
+      "they are solids",
+      "they do not vaporize easily",
+      "they usually dissolve in water",
+      "the elements forming the compounds normally have their valency electrons in a shared state"
+    ],
+    "answerIndex": 3,
+    "explanation": "Electrovalent (ionic) compounds involve transfer of electrons, not sharing."
+  },
+  {
+    "questionNumber": 22,
+    "question": "$50cm^3$ of hydrogen are sparked with $20cm^3$ of oxygen at 100°C and 1 atmosphere. The total volume of the residual gases is",
+    "options": [
+      "$50cm^3$",
+      "$10cm^3$",
+      "$40cm^3$",
+      "$30cm^3$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reaction: 2H₂ + O₂ → 2H₂O(g). At 100°C, water is gaseous. $20cm^3$ O₂ requires $40cm^3$ H₂, leaving $10cm^3$ H₂ unreacted. Products: $40cm^3$ H₂O(g). Total residual = unreacted H₂ ($10cm^3$) + H₂O ($40cm^3$) = $50cm^3$"
+  },
+  {
+    "questionNumber": 23,
+    "question": "Which of the following statements is true?",
+    "options": [
+      "an increase in the temperature of a given mass of gas increases the number of gas molecules",
+      "an increase in the temperature of the gas does not affect the kinetic energy",
+      "an increase in the pressure of the gas is proportional to the increase in volume",
+      "a decrease in the pressure of the gas is proportional to the increase in the volume at constant temperature"
+    ],
+    "answerIndex": 3,
+    "explanation": "Boyle's Law states that at constant temperature, pressure is inversely proportional to volume, so a decrease in pressure is proportional to an increase in volume."
+  },
+  {
+    "questionNumber": 24,
+    "question": "The pH of four solutions W, X, Y, Z are 4, 6, 8, 10 respectively, therefore",
+    "options": [
+      "none of these solutions is acidic",
+      "the pH of Y is made more acidic by addition of distilled water",
+      "z is the most acidic solution",
+      "W is the most acidic solution"
+    ],
+    "answerIndex": 3,
+    "explanation": "Lower pH means more acidic. W has pH 4, which is the lowest and therefore most acidic."
+  },
+  {
+    "questionNumber": 25,
+    "question": "When a bottle of coca-cola is opened, bubbles of gas evolve. The gas is",
+    "options": [
+      "hydrogen",
+      "carbon monoxide",
+      "carbon dioxide",
+      "sulphur dioxide"
+    ],
+    "answerIndex": 2,
+    "explanation": "Carbonated drinks contain dissolved carbon dioxide under pressure, which bubbles out when opened."
+  },
+  {
+    "questionNumber": 26,
+    "question": "Which one of the following options is not true for Mucor or Rhizopus? It",
+    "options": [
+      "grows on moist dead organic matter",
+      "is a plant",
+      "has cellulose cell wall",
+      "reproduces asexually"
+    ],
+    "answerIndex": 2,
+    "explanation": "Mucor and Rhizopus are fungi; they have chitin in their cell walls, not cellulose."
+  },
+  {
+    "questionNumber": 27,
+    "question": "Mucor or Rhizopus, carbohydrate is absorbed in the form of",
+    "options": [
+      "starch",
+      "sucrose",
+      "glucose",
+      "glycogen"
+    ],
+    "answerIndex": 2,
+    "explanation": "Fungi absorb simple sugars like glucose for energy."
+  },
+  {
+    "questionNumber": 28,
+    "question": "A plant which grows on another plant without apparent harm to the host plant is called",
+    "options": [
+      "a parasite",
+      "an epiphyte",
+      "a saprophyte",
+      "a predator"
+    ],
+    "answerIndex": 1,
+    "explanation": "Epiphytes grow on other plants for support but do not harm them (e.g., orchids)."
+  },
+  {
+    "questionNumber": 29,
+    "question": "The process represented by the equation is",
+    "options": [
+      "protein synthesis",
+      "respiration",
+      "photosynthesis",
+      "transpiration"
+    ],
+    "answerIndex": 2,
+    "explanation": "The equation mentioned (likely 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂) represents photosynthesis."
+  },
+  {
+    "questionNumber": 30,
+    "question": "The oxygen given off during the process is derived from",
+    "options": [
+      "sunlight",
+      "chlorophyll",
+      "water",
+      "CO₂"
+    ],
+    "answerIndex": 2,
+    "explanation": "In photosynthesis, oxygen released comes from the splitting of water molecules."
+  },
+  {
+    "questionNumber": 31,
+    "question": "The complex relationship between the members of a community and between the community as a whole and its physical environment is",
+    "options": [
+      "ecosystem",
+      "habitat",
+      "environment",
+      "niche"
+    ],
+    "answerIndex": 0,
+    "explanation": "An ecosystem includes all living organisms and their physical environment interacting as a system."
+  },
+  {
+    "questionNumber": 32,
+    "question": "A secchi disc is used in the determination of",
+    "options": [
+      "rainfall",
+      "tides",
+      "waves",
+      "turbidity"
+    ],
+    "answerIndex": 3,
+    "explanation": "A Secchi disc measures water clarity or turbidity."
+  },
+  {
+    "questionNumber": 33,
+    "question": "The cilia in paramecium are used for",
+    "options": [
+      "respiration",
+      "locomotion",
+      "protection",
+      "regulating food intake"
+    ],
+    "answerIndex": 1,
+    "explanation": "Paramecium uses cilia primarily for movement (locomotion) and feeding."
+  },
+  {
+    "questionNumber": 34,
+    "question": "Euglena may be classified as a plant because it",
+    "options": [
+      "has chloroplast",
+      "has a gullet",
+      "lives in a pond",
+      "possess a flagellum"
+    ],
+    "answerIndex": 0,
+    "explanation": "Euglena contains chloroplasts for photosynthesis, a plant-like characteristic."
+  },
+  {
+    "questionNumber": 35,
+    "question": "The mammalian stomach can carry out a number of processes except",
+    "options": [
+      "absorption of glucose",
+      "secretion of hydrochloric acid",
+      "secretion of gastric juice",
+      "production of trypsin"
+    ],
+    "answerIndex": 3,
+    "explanation": "Trypsin is produced by the pancreas, not the stomach. The stomach produces pepsin."
+  },
+  {
+    "questionNumber": 36,
+    "question": "Find the mean deviation of numbers: 4, 6, 5, 8, 12",
+    "options": [
+      "4",
+      "2.4",
+      "8.4",
+      "8"
+    ],
+    "answerIndex": 1,
+    "explanation": "Mean = (4+6+5+8+12)/5 = 35/5 = 7. Deviations: |4-7|=3, |6-7|=1, |5-7|=2, |8-7|=1, |12-7|=5. Sum=12. Mean deviation = 12/5 = 2.4."
+  },
+  {
+    "questionNumber": 37,
+    "question": "Evaluate $10P_5 \\times 8C_3$",
+    "options": [
+      "9760",
+      "490614",
+      "1693440",
+      "964962"
+    ],
+    "answerIndex": 2,
+    "explanation": "$10P_5 = 10\\times9\\times8\\times7\\times6 = 30240. 8C_3 = 56. Product = 30240\\times56 = 1,693,440.$"
+  },
+  {
+    "questionNumber": 38,
+    "question": "Find the sum to infinity of the following series: 3 + 2 + 4/3 + 8/9 + 16/27 ...",
+    "options": [
+      "1270",
+      "190",
+      "18",
+      "9"
+    ],
+    "answerIndex": 3,
+    "explanation": "This appears to be a geometric series? Check pattern: 3, 2, 4/3, 8/9, 16/27... ratio = 2/3. Sum = a/(1-r) = 3/(1-2/3)=3/(1/3)=9."
+  },
+  {
+    "questionNumber": 39,
+    "question": "Solve (1/3)x + 1/2 < (1/2)x - 1",
+    "options": [
+      "x > 3",
+      "x > 9",
+      "x < 3",
+      "x < -9"
+    ],
+    "answerIndex": 1,
+    "explanation": "(1/3)x + 0.5 < 0.5x -1 → 0.5+1 < 0.5x - (1/3)x → 1.5 < (1/6)x → x > 9."
+  },
+  {
+    "questionNumber": 40,
+    "question": "Solve the equation log₂(x-1) + log₂(x+2) = 2",
+    "options": [
+      "x = 0 or x = 1",
+      "x = 1 or x = 2",
+      "x = 2 or x = -3",
+      "x = 1/2 or x = 0"
+    ],
+    "answerIndex": 2,
+    "explanation": "log₂((x-1)(x+2)) = 2 → (x-1)(x+2) = 2² = 4 → x² + x - 2 - 4 = 0 → x² + x - 6 = 0 → (x-2)(x+3)=0 → x=2 or x=-3. Check domain: log₂(x-1) requires x>1, so x=-3 is invalid. Therefore, solution is x=2. #"
+  },
+  {
+    "questionNumber": 41,
+    "question": "An object placed 15cm in front of a converging lens produces an image 5cm high 20cm from the lens. Calculate the focal length of the lens and the height of the object.",
+    "options": [
+      "8.6cm and 3.75cm",
+      "8.6cm and 12cm",
+      "3.75cm and 9cm",
+      "3.75cm and 1cm"
+    ],
+    "answerIndex": 0,
+    "explanation": "1/f = 1/u + 1/v = 1/15 + 1/20 = 7/60 → f = 60/7 ≈ 8.57cm. Magnification m = v/u = 20/15 = 4/3. Image height = 5cm, so object height = 5/(4/3)=3.75cm."
+  },
+  {
+    "questionNumber": 42,
+    "question": "A wooden block floats in a liquid with one-quarter of its volume above the liquid. Find the density of the liquid, given that the density of the wood is 900 $kg/m^3$",
+    "options": [
+      "$600 kg/m^3$",
+      "$1200 kg/m^3$",
+      "$9600 kg/m^3$",
+      "$4000 kg/m^3$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Fraction submerged = 3/4. $p_{wood}/p_{liquid}$ = submerged fraction → 900/$p_{liquid}$ = 3/4 → $p_{liquid}$ = 900 \\times 4/3 = 1200 $kg/m^3$."
+  },
+  {
+    "questionNumber": 43,
+    "question": "If the reading of a Fortin's barometer is 76cm of Hg, find the atmospheric pressure in newtons per square meter. (take g = 9.81 $m/s^2$ and density of Hg = $13.6 g/cm^3$)",
+    "options": [
+      "0",
+      "$1.013\\times 10^5 N/m^2$",
+      "$1.01\\times 10^6 N/m^2$",
+      "$1.013\\times 10^7 N/m^2$"
+    ],
+    "answerIndex": 1,
+    "explanation": "$Pressure = hpg = 0.76m \\times ($13600 kg/m^3$) \\times 9.81 $m/s^2$ = 101,396$ Pa ≈ 1.013\\times10^5 N/m^2. (No image.)"
+  },
+  {
+    "questionNumber": 44,
+    "question": "Which of the following obeys Ohm's law?",
+    "options": [
+      "glass",
+      "diode",
+      "all electrolytes",
+      "all metals"
+    ],
+    "answerIndex": 3,
+    "explanation": "Ohm's law is obeyed by ohmic materials, primarily metals, under constant temperature."
+  },
+  {
+    "questionNumber": 45,
+    "question": "An alternating source is connected in series to a capacitor of capacitive reactance $10^3\\sqrt{3}Ω$ and a resistor of resistance $10^3Ω$. The impedance of the circuit is",
+    "options": [
+      "200$\\sqrt{3}$ Ω",
+      "2000 Ω",
+      "100$\\sqrt{3}$ Ω",
+      "1000 Ω"
+    ],
+    "answerIndex": 1,
+    "explanation": "Impedance Z = √(R² + Xc²) = √((10³)² + (10³√3)²) = √(10⁶ + 3 x 10⁶) = √(4 x 10⁶) = 2000 Ω. #"
+  },
+  {
+    "questionNumber": 46,
+    "question": "When a yellow card is observed through a blue glass, the card would appear",
+    "options": [
+      "black",
+      "green",
+      "red",
+      "white"
+    ],
+    "answerIndex": 0,
+    "explanation": "Blue glass transmits only blue light. Yellow card reflects red and green (yellow = red+green). No blue light is reflected, so it appears black."
+  },
+  {
+    "questionNumber": 47,
+    "question": "Which of the following statements are true in the structure of atoms?",
+    "options": [
+      "the atoms of the different elements differ only in the number of protons and electrons",
+      "the number of protons equals the number of electrons",
+      "atoms are constructed according to the plan of our solar system",
+      "all of the above"
+    ],
+    "answerIndex": 2,
+    "explanation": "The Bohr model of the atom suggests that electrons orbit the nucleus in defined paths, similar to planets around the sun. However, this is a simplified model and not entirely accurate."
+  },
+  {
+    "questionNumber": 48,
+    "question": "Two strings of the same length and under the same tension give notes of frequencies in the ratio 4:1. The masses of the strings are in the corresponding ratio of",
+    "options": [
+      "2:1",
+      "1:2",
+      "1:4",
+      "1:16"
+    ],
+    "answerIndex": 3,
+    "explanation": "Frequency f ∝ 1/√μ, and μ = mass/length, so f ∝ 1/√m. If f1/f2 = 4/1, then √(m2/m1)=4 → m2/m1=16 → m1:m2=1:16."
+  },
+  {
+    "questionNumber": 49,
+    "question": "Under constant tension and constant mass per unit length, the note produced by a plucked string is 500 Hz when the length of the string is 0.90 m. At what length is the frequency 150 Hz?",
+    "options": [
+      "3 m",
+      "4 m",
+      "5 m",
+      "6 m"
+    ],
+    "answerIndex": 0,
+    "explanation": "Frequency f ∝ 1/L. So f1 L1 = f2 L2 → $500\\times 0.90 = 150\\times L2 → L2 = 450/150 = 3 m. $"
+  },
+  {
+    "questionNumber": 50,
+    "question": "The wavelength of the first overtone of a note in a closed pipe of length 33 cm is",
+    "options": [
+      "22 cm",
+      "17 cm",
+      "44 cm",
+      "33 cm"
+    ],
+    "answerIndex": 2,
+    "explanation": "For a closed pipe, first overtone = 3rd harmonic. Wavelength $λ = 4L/3 = 4\\times33/3 = 44 cm.$"
+  }
+]

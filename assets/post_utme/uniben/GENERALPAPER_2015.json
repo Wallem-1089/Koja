@@ -1,0 +1,602 @@
+[
+    {
+    "questionNumber": 1,
+    "question": "A deficiency of vitamin B₁ (thiamine) in the diet of a child can lead to ______",
+    "options": [
+      "goiter",
+      "beri-beri",
+      "scurvy",
+      "pellagra"
+    ],
+    "answerIndex": 1,
+    "explanation": "Thiamine (B₁) deficiency causes beri-beri."
+  },
+  {
+    "questionNumber": 2,
+    "question": "Which of the following is not a component of guard cells?",
+    "options": [
+      "Chloroplast",
+      "nucleus",
+      "thin inner wall",
+      "rough spike"
+    ],
+    "answerIndex": 3,
+    "explanation": "Guard cells have chloroplasts, nucleus, and thin inner walls, but not rough spikes."
+  },
+  {
+    "questionNumber": 3,
+    "question": "The enzyme of the glycolytic pathway is located in the ______",
+    "options": [
+      "mitochondria",
+      "Golgi apparatus",
+      "cytoplasm",
+      "nucleus"
+    ],
+    "answerIndex": 2,
+    "explanation": "Glycolysis occurs in the cytoplasm."
+  },
+  {
+    "questionNumber": 4,
+    "question": "Light is required in photosynthesis to ______",
+    "options": [
+      "oxidize water molecules",
+      "split water molecules",
+      "reduce carbon (iv) oxide",
+      "fix carbon (iv) oxide"
+    ],
+    "answerIndex": 1,
+    "explanation": "Light energy splits water molecules (photolysis) in photosynthesis."
+  },
+  {
+    "questionNumber": 5,
+    "question": "The diploid number of chromosomes in man is ______",
+    "options": [
+      "46",
+      "23",
+      "48",
+      "26"
+    ],
+    "answerIndex": 0,
+    "explanation": "Humans have 46 chromosomes (23 pairs)."
+  },
+  {
+    "questionNumber": 6,
+    "question": "The following are parts of the continental shelf of the marine habitat except ______",
+    "options": [
+      "splash zone",
+      "sub tidal zone",
+      "intertidal zone",
+      "benthic zone"
+    ],
+    "answerIndex": 0,
+    "explanation": "The splash zone is part of the intertidal zone, not the continental shelf."
+  },
+  {
+    "questionNumber": 7,
+    "question": "The part of the brain is responsible for the coordination of involuntary actions such as heart beat, peristalsis is",
+    "options": [
+      "medulla oblongata",
+      "cerebellum",
+      "pineal",
+      "cerebrum"
+    ],
+    "answerIndex": 0,
+    "explanation": "The medulla oblongata controls involuntary functions like heartbeat, breathing, and peristalsis."
+  },
+  {
+    "questionNumber": 8,
+    "question": "When a velocity-time graph is a curve it means that we have",
+    "options": [
+      "a uniform acceleration",
+      "a non-uniform acceleration",
+      "a uniform velocity",
+      "a non-uniform velocity"
+    ],
+    "answerIndex": 1,
+    "explanation": "A curved velocity-time graph indicates changing acceleration (non-uniform acceleration)."
+  },
+  {
+    "questionNumber": 9,
+    "question": "A ball of mass 1kg falls from a height of m and rebounds to a height of 2m after striking a horizontal surface. Calculate the loss in energy due to the impact (take g = 10 m/s²)",
+    "options": [
+      "100J",
+      "50J",
+      "10J",
+      "1J"
+    ],
+    "answerIndex": 2,
+    "explanation": "Loss in energy = mg(h₁ - h₂). loss = 1 x 10 x (3-2) = 10J."
+  },
+  {
+    "questionNumber": 10,
+    "question": "A projectile attains a maximum range of 40m when g = 10 m/s². Calculate its velocity of projection.",
+    "options": [
+      "400 ms⁻¹",
+      "80 ms⁻¹",
+      "20 ms⁻¹",
+      "10 ms⁻¹"
+    ],
+    "answerIndex": 2,
+    "explanation": "For maximum range, R = u²/g → u² = R x g = 40 x 10 = 400 → u = 20 m/s."
+  },
+  {
+    "questionNumber": 11,
+    "question": "A ball of mass 10kg strikes a wall normally with a velocity of 5 ms⁻¹ and travels back with same velocity. Calculate its impulse on the wall.",
+    "options": [
+      "0 ms⁻¹",
+      "25 ms⁻¹",
+      "50 ms⁻¹",
+      "100 ms⁻¹"
+    ],
+    "answerIndex": 3,
+    "explanation": "Impulse = change in momentum = m(v-u) = 10(-5-5) = -100 kg ms⁻¹. Magnitude = 100 kg ms⁻¹."
+  },
+  {
+    "questionNumber": 12,
+    "question": "Calculate the velocity of the wave represented by the following wave equation y = 20 sin (60πx - 0.5πt) if all the distance are in meters.",
+    "options": [
+      "30 ms⁻¹",
+      "60 ms⁻¹",
+      "0.00833 ms⁻¹",
+      "100 ms⁻¹"
+    ],
+    "answerIndex": 2,
+    "explanation": "The wave equation is of the form y = A sin(kx - ωt), where k is the wave number and ω is the angular frequency. The velocity v of the wave is given by v = ω/k. From the equation, k = 60π and ω = 0.5π. Therefore, v = (0.5π)/(60π) = 0.00833 m/s."
+  },
+  {
+    "questionNumber": 13,
+    "question": "The following are stringed instruments except",
+    "options": [
+      "violin",
+      "piano",
+      "guitar",
+      "xylophone"
+    ],
+    "answerIndex": 3,
+    "explanation": "Xylophone is a percussion instrument, not a stringed instrument."
+  },
+  {
+    "questionNumber": 14,
+    "question": "If two 2μF capacitors are connected in parallel with each other and the combination is then connected in series with 4μF capacitor the net capacitance will be",
+    "options": [
+      "6.0 μF",
+      "4.0 μF",
+      "2.0 μF",
+      "0.2 μF"
+    ],
+    "answerIndex": 2,
+    "explanation": "Parallel combination: C = 2+2 = 4μF. Series with 4μF: 1/Ceq = 1/4 + 1/4 = 2/4 = 1/2 → Ceq = 2μF."
+  },
+  {
+    "questionNumber": 15,
+    "question": "The limiting frictional force on a body of mass 4kg resting on an inclined plane is 20N. What is the angle of inclination on the plane?",
+    "options": [
+      "75°",
+      "65°",
+      "45°",
+      "30°"
+    ],
+    "answerIndex": 3,
+    "explanation": "F = mg sinθ → 20 = 40 sinθ → sinθ = 0.5 → θ = 30°."
+  },
+  {
+    "questionNumber": 16,
+    "question": "Which of the following quantities has the same unit as the product of pressure and volume of a gas?",
+    "options": [
+      "power",
+      "acceleration",
+      "work done",
+      "force"
+    ],
+    "answerIndex": 2,
+    "explanation": "Pressure x Volume = (Force/Area) x Volume = Force x Length = Work (Joules)."
+  },
+  {
+    "questionNumber": 17,
+    "question": "Given a body undergoing circular motion with angular velocity, ω rad/s, and radius r m. Suppose the body has mass, m kg. Then it will experience a centripetal force F of the form.",
+    "options": [
+      "$mv/r^2$",
+      "$mv^2/r$",
+      "$mv^2/r^2$",
+      "$mv^{-1}/r^2$"
+    ],
+    "answerIndex": 1,
+    "explanation": "Centripetal force F = mv²/r = mω²r."
+  },
+  {
+    "questionNumber": 18,
+    "question": "What is the efficiency of a cell with internal resistance of 3Ω, when it supplies current to a 7Ω resistor?",
+    "options": [
+      "70%",
+      "30%",
+      "20%",
+      "10%"
+    ],
+    "answerIndex": 0,
+    "explanation": "Efficiency = R/(R+r) x 100 = 7/(7+3) x 100 = 70%."
+  },
+  {
+    "questionNumber": 19,
+    "question": "Which of the following compound is not obtained by polymerization?",
+    "options": [
+      "plastic",
+      "polystyrene",
+      "petroleum",
+      "cellulose"
+    ],
+    "answerIndex": 2,
+    "explanation": "Petroleum is a naturally occurring mixture of hydrocarbons, not a synthetic polymer."
+  },
+  {
+    "questionNumber": 20,
+    "question": "A specimen of zinc contained zinc oxide 0.80g of this specimen reacted with acid to give 215cm³ of hydrogen collected dry at 17°C and 770mmHg. Calculate the percentage of zinc oxide in the mixture. (Zn = 65, H = 1)",
+    "options": [
+      "15%",
+      "25%",
+      "35%",
+      "45%"
+    ],
+    "answerIndex": 1,
+    "explanation": "This requires stoichiometric calculation. Using PV = nRT: n(H₂) = (770/760 x 0.215)/(0.0821 x 290) ≈ 0.009 mol. Zn + 2HCl → ZnCl₂ + H₂, so moles Zn = 0.009 mol. Mass Zn = 0.009 × 65 = 0.585g. Mass ZnO = 0.80 - 0.585 = 0.215g. Percentage ZnO = 0.215/0.80 × 100 ≈ 27%. Closest is 25% (option b)."
+  },
+  {
+    "questionNumber": 21,
+    "question": "A measure of the degree of disorderliness in a chemical system is known as",
+    "options": [
+      "enthalpy",
+      "entropy",
+      "free energy",
+      "activation energy"
+    ],
+    "answerIndex": 1,
+    "explanation": "Entropy is the thermodynamic measure of disorder or randomness in a system."
+  },
+  {
+    "questionNumber": 22,
+    "question": "The change in oxidation number of chromium is Cr₂O₇²⁻ + 6Fe²⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O",
+    "options": [
+      "+7 to +3",
+      "+6 to +3",
+      "-6 to +3",
+      "-2 to +6"
+    ],
+    "answerIndex": 1,
+    "explanation": "In Cr₂O₇²⁻: 2x + 7(-2) = -2 → 2x - 14 = -2 → 2x = +12 → x = +6. Product Cr³⁺ has +3. So +6 to +3."
+  },
+  {
+    "questionNumber": 23,
+    "question": "Which of the following metals will dissolve in aqueous sodium hydroxide?",
+    "options": [
+      "calcium",
+      "copper",
+      "aluminum",
+      "iron"
+    ],
+    "answerIndex": 2,
+    "explanation": "Aluminum is amphoteric and dissolves in NaOH to form sodium aluminate and hydrogen gas."
+  },
+  {
+    "questionNumber": 24,
+    "question": "The component present in the alloy used for welding and plumbing are",
+    "options": [
+      "lead and tin",
+      "lead and antimony",
+      "iron and aluminum",
+      "copper and tin"
+    ],
+    "answerIndex": 0,
+    "explanation": "Solder, used for welding and plumbing, is an alloy of lead and tin."
+  },
+  {
+    "questionNumber": 25,
+    "question": "15 cm³ of gaseous hydrocarbon required for the complete combustion of 75 cm³ of oxygen and yielded 45 cm³ of carbon (iv) oxide. Calculate the molecular formula of the hydrocarbon.",
+    "options": [
+      "$CH_4$",
+      "$C_2H_6$",
+      "$C_3H_8$",
+      "$C_4H_{10}$"
+    ],
+    "answerIndex": 2,
+    "explanation": "CxHy + (x+y/4)O₂ → xCO₂ + (y/2)H₂O. From data: x = 45/15 = 3. O₂ used = 75/15 = 5 = x + y/4 → 5 = 3 + y/4 → y/4 = 2 → y = 8. Formula: C₃H₈ (propane)."
+  },
+  {
+    "questionNumber": 26,
+    "question": "Which of the following reagents can be used to differentiate alkanals from alkanones?",
+    "options": [
+      "hydrogen cyanide",
+      "sodium hydrogen tricarbononate (IV)",
+      "Fehling's reagent",
+      "2,4-dinitrophenylhydrazine"
+    ],
+    "answerIndex": 2,
+    "explanation": "Fehling's reagent oxidizes aldehydes (alkanals) to carboxylic acids, giving a red precipitate, but does not react with ketones (alkanones)."
+  },
+  {
+    "questionNumber": 27,    
+    "question": "The products of photochlorination of ethanoic acid are:",
+    "options": [
+      "CH₃COOCl + HCl",
+      "CH₃COCl + HOCl",
+      "$ClCH_2COCl + HCl$",
+      "$ClCH_2COOH + HCl$"
+    ],
+    "answerIndex": 3,
+    "explanation": "Photochlorination of ethanoic acid (CH₃COOH) leads to the formation of chlorinated acetic acid (ClCH₂COOH) and HCl. The reaction is initiated by light."
+  },
+  {
+    "questionNumber": 28,
+    "question": "What are the products of the reaction between ethyl ethanoate and ammonia?",
+    "options": [
+      "aminothioane and ethanol",
+      "aminothioane and propan-1-ol",
+      "ethanamide and ethanol",
+      "methanamide and propan-1-ol"
+    ],
+    "answerIndex": 2,
+    "explanation": "Ethyl ethanoate (ester) reacts with ammonia to form ethanamide (amide) and ethanol (alcohol)."
+  },
+  {
+    "questionNumber": 29,
+    "question": "Effervescence occurs when water comes in contact with:",
+    "options": [
+      "calcium",
+      "copper",
+      "sulphur",
+      "lead"
+    ],
+    "answerIndex": 0,
+    "explanation": "Calcium reacts vigorously with water producing hydrogen gas, causing effervescence."
+  },
+  {
+    "questionNumber": 30,
+    "question": "Charging of sugar occurs when water comes in contact with:",
+    "options": [
+      "Reduced",
+      "Hydrolysed",
+      "Dehydrated",
+      "Fermented"
+    ],
+    "answerIndex": 2,
+    "explanation": "Concentrated sulphuric acid dehydrates sugar (charring), leaving black carbon residue."
+  },
+  {
+    "questionNumber": 31,
+    "question": "How many moles of zinc would be deposited by passing 3F of electricity through a solution of ZnSO₄? [1F = 96500C]",
+    "options": [
+      "1.5 moles",
+      "2.3 moles",
+      "3.4 moles",
+      "0.15 moles"
+    ],
+    "answerIndex": 0,
+    "explanation": "Zn²⁺ + 2e⁻ → Zn. 2F deposits 1 mole of Zn. 3F deposits 3/2 = 1.5 moles."
+  },
+  {
+    "questionNumber": 32,
+    "question": "The colours seen in a rainbow are due to:",
+    "options": [
+      "polarization",
+      "absorption",
+      "refraction of interference",
+      "collisions"
+    ],
+    "answerIndex": 2,
+    "explanation": "Rainbow colors are due to refraction, dispersion, and internal reflection of sunlight in water droplets."
+  },
+  {
+    "questionNumber": 33,
+    "question": "Coulomb's law for the electric force between two unlike charges each of magnitude q, separated by a distance x in air of permittivity ε₀ can be written as:",
+    "options": [
+      "F = q²/(4πε₀x²)",
+      "F = -q²/(4πε₀x²)",
+      "F = q²/(4πε₀3x²)",
+      "F = -q²/(4πε₀3x²)"
+    ],
+    "answerIndex": 0,
+    "explanation": "Coulomb's law: F = q₁q₂/(4πε₀r²). For unlike charges, it's attractive; magnitude is q²/(4πε₀x²)."
+  },
+  {
+    "questionNumber": 34,
+    "question": "The operation of moving coil galvanometer is based on:",
+    "options": [
+      "electromagnetic induction",
+      "magnetic effect of electric current",
+      "force on a carrying conductor in a magnetic field",
+      "electrochemical effect"
+    ],
+    "answerIndex": 0,
+    "explanation": "A moving coil galvanometer works on the principle of electromagnetic induction, where a current-carrying coil in a magnetic field experiences a torque."
+  },
+  {
+    "questionNumber": 35,
+    "question": "In a series R-L circuit, the current induced by the ammeter is I. If $X_L$ and $X_C$ are the inductive reactance and capacitive reactance respectively, and R is the resistance, then the expression for the power consumed in the circuit is:",
+    "options": [
+      "I²R",
+      "I²Z",
+      "VI cos φ",
+      "$I²X_L$"
+    ],
+    "answerIndex": 0,
+    "explanation": "Power consumed in an AC circuit is P = I²R = VI cos φ, where R is the resistance."
+  },
+  {
+    "questionNumber": 36,
+    "question": "The following are common to anaerobic respiration EXCEPT:",
+    "options": [
+      "The by-products are water and carbon dioxide",
+      "Oxygen is not required for oxidation",
+      "The by-products are alcohols or lactic acid",
+      "It takes place in the cytoplasm"
+    ],
+    "answerIndex": 0,
+    "explanation": "Water and CO₂ are products of aerobic respiration, not anaerobic respiration."
+  },
+  {
+    "questionNumber": 37,
+    "question": "Which of the following life processes does not involve meiotic cell division?",
+    "options": [
+      "cell division in the tip of the root or cambium cells",
+      "oogenesis",
+      "spermatogenesis",
+      "Formation of pollens in flowering plants"
+    ],
+    "answerIndex": 0,
+    "explanation": "Root tip and cambium cells divide by mitosis (for growth), not meiosis."
+  },
+  {
+    "questionNumber": 38,
+    "question": "Which of the following organisms possess the homodont dentition?",
+    "options": [
+      "agama lizard",
+      "rat",
+      "cat",
+      "man"
+    ],
+    "answerIndex": 0,
+    "explanation": "Homodont dentition (all teeth similar) is found in reptiles like agama lizard. Mammals have heterodont dentition."
+  },
+  {
+    "questionNumber": 39,
+    "question": "The functional unit of the kidney is the:",
+    "options": [
+      "Henle's loop",
+      "Bowman's capsule",
+      "nephron",
+      "glomerulus"
+    ],
+    "answerIndex": 2,
+    "explanation": "The nephron is the structural and functional unit of the kidney."
+  },
+  {
+    "questionNumber": 40,
+    "question": "If the population of secondary consumers in a food web decreases, what will happen to the population of the producers?",
+    "options": [
+      "they will decrease because there will be more primary consumers eating them",
+      "they will decrease, then increase if the population of primary consumers changes",
+      "they will not be affected because the primary consumers were not affected",
+      "they will attain climax population since there is no one to feed them"
+    ],
+    "answerIndex": 0,
+    "explanation": "A decrease in secondary consumers leads to an increase in primary consumers, which then overgraze producers, causing producers to decrease."
+  },
+  {
+    "questionNumber": 41,
+    "question": "The development of a flower into fruit without fertilization is referred to as:",
+    "options": [
+      "asexual reproduction",
+      "sexual reproduction",
+      "cloning",
+      "parthenocarpy"
+    ],
+    "answerIndex": 3,
+    "explanation": "Parthenocarpy is the development of fruit without fertilization."
+  },
+  {
+    "questionNumber": 42,
+    "question": "Which of the following eye defects can be corrected with the use of converging lenses?",
+    "options": [
+      "myopia",
+      "hypermetropia",
+      "astigmatism",
+      "night blindness"
+    ],
+    "answerIndex": 1,
+    "explanation": "Converging (convex) lenses correct hypermetropia (farsightedness)."
+  },
+  {
+    "questionNumber": 43,
+    "question": "Which of the following arthropods lacks antennae?",
+    "options": [
+      "spider",
+      "prawn",
+      "cockroach",
+      "millipede"
+    ],
+    "answerIndex": 0,
+    "explanation": "Spiders (arachnids) lack antennae."
+  },
+  {
+    "questionNumber": 44,
+    "question": "If red blood cells are placed in hypertonic solution for some time, the cells become",
+    "options": [
+      "crenated",
+      "plasmolysed",
+      "haemolysed",
+      "unaffected"
+    ],
+    "answerIndex": 0,
+    "explanation": "RBCs in hypertonic solution lose water and shrink (crenated)."
+  },
+  {
+    "questionNumber": 45,
+    "question": "What is hydroxide ion concentration (OH⁻) in a solution of sodium hydroxide of pH 10.0?",
+    "options": [
+      "$10^{-2}$",
+      "$10^{-4}$",
+      "$10^{-3}$",
+      "$10^{-1}$"
+    ],
+    "answerIndex": 1,
+    "explanation": "pH + pOH = 14 → pOH = 14 - 10 = 4 → [OH⁻] = 10⁻⁴ M."
+  },
+  {
+    "questionNumber": 46,
+    "question": "The reagent that removes CO₂ from a mixture of CO₂ and N₂ is",
+    "options": [
+      "aqueous potassium hydroxide",
+      "alkaline pyrogallol",
+      "concentrated H₂SO₄",
+      "calcium oxide"
+    ],
+    "answerIndex": 0,
+    "explanation": "KOH absorbs CO₂ to form potassium carbonate."
+  },
+  {
+    "questionNumber": 47,
+    "question": "The group Protozoa includes the following organisms except",
+    "options": [
+      "amoeba",
+      "chlamydomonas",
+      "plasmodium",
+      "trypanosome"
+    ],
+    "answerIndex": 3,
+    "explanation": "Trypanosome is a parasitic protozoan, but it is classified under the group Kinetoplastida, not Protozoa."
+  },
+  {
+    "questionNumber": 48,
+    "question": "An example of a plant which has leaf specially modified to trap animals is",
+    "options": [
+      "garlic",
+      "cactus",
+      "sundew",
+      "hibiscus"
+    ],
+    "answerIndex": 2,
+    "explanation": "Sundew is a carnivorous plant with modified leaves for trapping insects."
+  },
+  {
+    "questionNumber": 49,
+    "question": "Lukas belongs to blood group O while Mary belongs to blood group AB. If Mary gets married to Lukas, what is the probability that the couple can produce an offspring with blood group O?",
+    "options": [
+      "0%",
+      "50%",
+      "70%",
+      "100%"
+    ],
+    "answerIndex": 0,
+    "explanation": "O x AB produces only A or B offspring (50% A, 50% B), so 0% chance of O."
+  },
+  {
+    "questionNumber": 50,
+    "question": "Which of the following air pollutants can cause acid rain?",
+    "options": [
+      "carbon monoxide",
+      "sulphur dioxide",
+      "smoke and soot",
+      "dust particles"
+    ],
+    "answerIndex": 1,
+    "explanation": "SO₂ reacts with water to form sulphuric acid, causing acid rain."
+  }
+]

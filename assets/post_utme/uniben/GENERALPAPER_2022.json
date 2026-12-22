@@ -4,175 +4,175 @@
     "question": "In a class of 40 students, 32 offer mathematics, 24 offer physics. How many offer both mathematics and physics?",
     "options": ["20", "16", "8", "4"],
     "answerIndex": 1,
-    "explanation": "$Using the set formula n(A∪B) = n(A) + n(B) - n(A∩B): 40 = 32 + 24 - X, therefore  X = 16$."
+    "explanation": "$Using the set formula n(AUB) = n(A) + n(B) - n(A∩B): 40 = 32 + 24 - X, therefore  X = 16$."
   },
     {
     "questionNumber": 2,
     "question": "Simplify Simplify $1 - 2 \\frac{1}{3}  \\times 1 \\frac{1}{4}) + \\frac{3}{4}$ ",
     "options": ["$1 \\frac{1}{5}$", "$1 \\frac{19}{60}$", "$2 \\frac{7}{60}$", "$2 \\frac{31}{60}$"],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "$1 - 2 \\frac{1}{3}  \\times 1 \\frac{1}{4}) + \\frac{3}{4} = 1 - \\frac{7}{3} \\times \\frac{5}{4} + \\frac{3}{4} = 1 - \\frac{35}{12} + \\frac{3}{4} = 1 - \\frac{35}{12} + \\frac{9}{12} = 1 - \\frac{26}{12} = 1 - 2 \\frac{2}{12} = 1 - 2 \\frac{1}{6} = -1 \\frac{1}{6}$."
     },
     {
     "questionNumber": 3,
     "question": "The sum of four numbers is 1214. What is the average expressed in a base five",
     "options": ["114", "141", "401", "411"],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "The average of the four numbers is 1214 ÷ 4 = 303. To convert 303 to base five, we divide by 5 repeatedly: 303 ÷ 5 = 60 remainder 3, 60 ÷ 5 = 12 remainder 0, 12 ÷ 5 = 2 remainder 2, and finally, 2 ÷ 5 = 0 remainder 2. Reading the remainders from bottom to top gives us the base five representation: $2203_5$. However, since the options provided do not match this result, it seems there may be a discrepancy in the question or options."
     },
     {
     "questionNumber": 4,
     "question": "The length a person can jump is inversely proportional to his weight. If a 20kg person can jump 1.5m. find the constant proportionality",
     "options": ["60", "30", "20", "15"],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "Since the length a person can jump is inversely proportional to his weight, we have: length = k/weight, where k is the constant of proportionality. Substituting the given values: 1.5 = k/20, so k = 30."
   },
   {
     "questionNumber": 5,
     "question": "A trapezium has two parallel sides of length, 5cm and 9cm. if the area is 21cm² find the distance between the parallel sides",
     "options": ["3cm", "4cm", "6cm", "7cm"],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "The area of a trapezium is given by the formula: Area = 1/2 * (sum of parallel sides) * height. Let h be the distance between the parallel sides. Then, we have: 21 = 1/2 * (5 + 9) * h, which simplifies to 21 = 1/2 * 14 * h, or 21 = 7h. Solving for h gives us h = 3cm."
   },
   {
     "questionNumber": 6,
     "question": "Which of the following zones is NOT part of a non-luminous Bunsen flame?",
     "options": ["Blue zone", "Unburnt", "Bright yellow luminous zone", "non-luminous zone"],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "The blue zone is part of the luminous flame, not the non-luminous flame. The non-luminous flame consists of the unburnt zone, the bright yellow luminous zone, and the non-luminous zone."
   },
   {
     "questionNumber": 7,
     "question": "Which of the following is a secondary air pollutant?",
     "options": ["particulate dust", "Sulphur(IV)oxide", "Ozone", "Chlorofluorocarbons"],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "Ozone is a secondary air pollutant because it is not emitted directly into the air but is formed by chemical reactions between primary pollutants (like nitrogen oxides and volatile organic compounds) in the presence of sunlight."
   },
   {
     "questionNumber": 8,
     "question": "Ammonia can be obtained from diammonium tetraoxosulphate(VI) by heating it with",
     "options": ["dilute HCl", "conc. H₂SO₄", "CuSO₄", "NaOH"],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Ammonia can be obtained from diammonium tetraoxosulphate(VI) (also known as ammonium sulfate) by heating it with a strong base like sodium hydroxide (NaOH). The reaction is as follows: (NH₄)₂SO₄ + 2NaOH → 2NH₃ + Na₂SO₄ + 2H₂O."
   },
   {
     "questionNumber": 9,
     "question": "Which of the following compounds is a soapless detergent?",
     "options": ["C₁₂H₂₅OSO₃ Na", "C₁₇H₂₅COONa", "$C_6H₅OH$", "D. C₄H₉COOC₂H₅"],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "Soapless detergents are synthetic detergents that do not contain soap. They are usually made from petrochemicals and have a sulfonate or sulfate group. Among the options provided, C₁₂H₂₅OSO₃ Na is a soapless detergent, as it contains a sulfonate group (OSO₃⁻) and is derived from a long-chain hydrocarbon (C₁₂H₂₅). The other compounds listed are either soaps or do not have the characteristics of soapless detergents."
   },
   {
     "questionNumber": 10,
     "question": "A motor-car is uniformity retarded and brought to rest from a speed of 90km/h in 10s. Find its acceleration.",
     "options": ["25 ms⁻¹", "2.5 ms⁻²", " -2.5 ms⁻²", " -2.5 ms⁻¹"],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "To find the acceleration, we can use the formula: acceleration (a) = (final velocity (v) - initial velocity (u)) / time (t). The initial velocity u = 90 km/h = 90 * (1000 m / 3600 s) = 25 m/s. The final velocity v = 0 m/s (since the car comes to rest). The time t = 10 s. Therefore, a = (0 - 25) / 10 = -25 / 10 = -2.5 m/s². The negative sign indicates that the car is decelerating."
   },
   {
     "questionNumber": 11,
     "question": "Determine the quantity of heat in joules given out when a piece of iron of mass 40g and specific heat capacity 460Jkg⁻¹ °C cools from 70°C to 40°C",
     "options": ["552J", "736J", "1288J", "368.1"],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "The quantity of heat given out can be calculated using the formula: Q = mcΔT, where m is the mass, c is the specific heat capacity, and ΔT is the change in temperature. Substituting the given values: Q = 0.04 kg * 460 J/kg°C * (70°C - 40°C) = 0.04 * 460 * 30 = 552 J."
   },
   {
     "questionNumber": 12,
     "question": "Which of the following is not a characteristic of the image formed in a plane mirror",
     "options": ["The same size as the object", "As far behind the mirror as the object is in front", "Real", "Laterally inverted."],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "The image formed in a plane mirror is virtual, not real. It cannot be projected onto a screen and appears to be located behind the mirror at the same distance as the object is in front of it. The other characteristics listed (same size, laterally inverted, and as far behind the mirror as the object is in front) are true for images formed by plane mirrors."
   },
   {
     "questionNumber": 13,
     "question": "The angle between a plane mirror and an incident ray is 35°. Find the angle of reflection.",
     "options": ["35°", "50°", "45°", "70°"],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "The angle of reflection is equal to the angle of incidence. Since the angle between the plane mirror and the incident ray is 35°, the angle of incidence is 90° - 35° = 55°. Therefore, the angle of reflection is also 55°."
   },
   {
     "questionNumber": 14,
     "question": "Which of the following properties of radiations from radioactive substances is FALSE",
     "options": ["Gamma rays are deflected by a magnetic field", "Alpha particle is a helium nucleus", "Beta rays are streams of high energy electrons", "Beta rays are strongly deflected by a magnetic field"],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "The statement 'Beta rays are streams of high energy electrons' is FALSE. Beta rays are indeed streams of electrons (or positrons), but they are not necessarily high energy. The energy of beta particles can vary widely, and they can be low-energy as well. The other statements about gamma rays, alpha particles, and the deflection of beta rays by magnetic fields are true."
   },
   {
     "questionNumber": 15,
     "question": "A machine with a velocity ratio of 6 requires 800.1J of work to raise a load of 640N through a vertical distance of 1m. Find the efficiency of the machine",
     "options": ["20%", "64%", "80%", "75%"],
-    "answerIndex": 0,
-    "explanation": "Null"
+    "answerIndex": 2,
+    "explanation": "The efficiency of a machine is given by the ratio of the useful work output to the total work input, expressed as a percentage. The useful work output is the product of the load and the distance it is raised, which is 640 N * 1 m = 640 J. The total work input is 800.1 J. Therefore, the efficiency is (640 J / 800.1 J) * 100% = 80%."
   },
   {
     "questionNumber": 16,
     "question": "The overall reaction in glycolysis can be summarized as",
     "options": ["C₆H₁₂O₆ → C₃H₄O₃ + 4H + ATP", "C₆H₁₂O₆ → 2C₃H₄O₃ + 4H + 2ATP", "C₆H₁₂O₆ → 2C₃H₄O₃ + 4H + ADP", "C₆H₁₂O₆ → 2C₃H₄O₃ + 4H + ADP"],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "The overall reaction in glycolysis is the breakdown of one molecule of glucose (C₆H₁₂O₆) into two molecules of pyruvate (C₃H₄O₃), along with the production of 4 hydrogen ions (H⁺) and a net gain of 2 ATP molecules. The correct representation of this reaction is: C₆H₁₂O₆ → 2C₃H₄O₃ + 4H⁺ + 2ATP."
   },
   {
     "questionNumber": 17,
     "question": "The curvature movement of plants in response to the stimulus of water is called",
     "options": ["hydrotropism.", "Geotropism.", "Phototropism.", "Thigmotropism."],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "Hydrotropism is the curvature movement of plants in response to the stimulus of water."
   },
   {
     "questionNumber": 18,
     "question": "Two organelles directly involved in mitotic cell division are",
     "options": ["nucleus and mitochondrion.", "ribosome and nucleus.", "centriole and Golgi apparatus.", "nucleus and centriole."],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "The two organelles directly involved in mitotic cell division are the nucleus and the centriole. The nucleus contains the genetic material that is duplicated and segregated during mitosis, while centrioles play a crucial role in organizing the microtubules that form the mitotic spindle, which is essential for chromosome separation."
   },
   {
     "questionNumber": 19,
     "question": "The following statements about mitotic cell division are correct except that",
     "options": ["it occurs only in young cells.", "it occurs in somatic cells.", "the chromosome number of the daughter cell is the same as that of the parent.", "the genetic composition of the mother cell is the same as that of the daughter cell."],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "The statement 'the genetic composition of the mother cell is the same as that of the daughter cell' is incorrect. In mitotic cell division, the genetic composition of the daughter cells is identical to each other and to the parent cell, but it is not accurate to say that the mother cell's genetic composition remains unchanged after division. The mother cell undergoes changes during mitosis, including chromosome condensation and segregation, which result in two genetically identical daughter cells."
   },
   {
     "questionNumber": 20,
     "question": "The longest bone in the body is the",
     "options": ["humerus.", "femur", "scapula.", "tibia."],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "The femur, also known as the thigh bone, is the longest and strongest bone in the human body. It extends from the hip to the knee and plays a crucial role in supporting the weight of the body and enabling movement."
   },
   {
     "questionNumber": 21,
     "question": "Which of the following structures is not a skeletal material?",
     "options": ["Chitin", "Cartilage", "Bone", "Muscle"],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Muscle is not a skeletal material. It is a type of tissue that is responsible for movement and force generation in the body, while chitin, cartilage, and bone are all components of the skeletal system that provide support and structure."
   },
   {
     "questionNumber": 22,
     "question": "The reason why the flow of blood through the capillaries is very slow is",
     "options": ["because the walls of capillaries are very thin,", "to avoid high blood pressure.", "to ensure that the individual does not get dizzy.", "to allow adequate time for exchange of materials,"],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "The flow of blood through the capillaries is very slow because the walls of capillaries are very thin. This thinness allows for efficient exchange of materials (such as oxygen, carbon dioxide, nutrients, and waste products) between the blood and the surrounding tissues. The slow flow ensures that there is enough time for these exchanges to occur effectively."
   },
   {
     "questionNumber": 23,
     "question": "Which of the following features is not characteristic of arteries? Arteries",
     "options": ["possess valves at intervals throughout their length", "have thick muscular and elastic walls", "carry blood away from the heart", "transport oxygenated blood with the exception of the pulmonary artery"],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "Arteries do not possess valves at intervals throughout their length. Valves are found in veins and some capillaries to prevent the backflow of blood."
   },
   {
     "questionNumber": 24,
     "question": "A group of rats placed in an air tight box for some hours died because they",
     "options": ["breathed in air containing nitrogen", "produced carbon dioxide", "ran short of energy", "Used up the available oxygenl"],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "The rats died because they used up the available oxygen in the air tight box."
   },
   {
     "questionNumber": 25,
     "question": "which of the following instruments has a pure tone",
     "options": ["Vibrating string", "tuning fork", "Siren", "Violin"],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "A tuning fork produces a pure tone because it vibrates at a single frequency."
   },
   {
     "questionNumber": 26,
@@ -186,14 +186,14 @@
     "question": "Which one of the following has the highest specific heat capacity?",
     "options": ["Water", "Liquid hydrogen", "Copper", "Lead"],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "Water has the highest specific heat capacity among the given options."
   },
   {
     "questionNumber": 28,
     "question": "Which of the following source of energy is non-renewable?",
     "options": ["Tides", "Solar", "Ocean waves", "Fuel"],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Fuel is a non-renewable source of energy."
   },
   {
     "questionNumber": 29,

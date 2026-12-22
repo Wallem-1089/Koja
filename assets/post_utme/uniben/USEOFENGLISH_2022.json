@@ -4,21 +4,21 @@
     "question": "After each of the following sentences, a list of possible interpretations is given. Choose the interpretation that you consider most appropriate for each sentence.\nHad it been possible to leave the country then, I would have done so.This means that ",
     "options": ["I have not left the country and nothing will make me leave", "I wanted to leave the country and I did", "I will definitely leave the country one day", "I would have liked to leave the countyr but I wasn't able to "],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "The sentence is a third conditional expressing a past unreal situation. It means the speaker wanted to leave but it was not possible at that time."
     },
     {
     "questionNumber": 2,
     "question": "After each of the following sentences, a list of possible interpretations is given. Choose the interpretation that you consider most appropriate for each sentence.\nThe proprietor and his accountant have had a running battle over the last financial report. This means that they have had",
     "options": ["an argument which developed into a fight", "a series of arguments on the report", "to work hard to complete the report", "difficulties understanding the report"],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "The sentence indicates a ongoing conflict or disagreement between the proprietor and his accountant regarding the financial report."
     },
     {
     "questionNumber": 3,
     "question": "After each of the following sentences, a list of possible interpretations is given. Choose the interpretation that you consider most appropriate for each sentence.\nUnless you don't want to become a teacher, there's no reason for not accepting the sponsorship. This means that you should ",
     "options": ["not refuse the sponsorship", "refuse the sponsorship if you want to become a teacher", "not refuse the sponsorship if you don't want to become a teacher", "refuse the sponsorship whether you want to become a teacher or not"],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "The sentence is a double negative, which means that if you want to become a teacher, you should accept the sponsorship. Therefore, the correct interpretation is that you should not refuse the sponsorship."
     },
     {
     "questionNumber": 4,
@@ -44,49 +44,49 @@
     "question": "The second sentence suggests that Tony's farm is good:",
     "options": ["For religious camping and meditation", "For escaping from the city noise", "As a rendezvous for lovers", "As a location for serious meetings"],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "The context of the passage indicates that Tony's farm is a place where people can meet and interact, suggesting it is suitable as a rendezvous for lovers."
   },
   {
     "questionNumber": 7,
     "question": "From the description of the farm and surrounding, we can infer that the barbed wire is",
     "options": ["Fading because of rain", "An unnecessary addition protection", "Colourless in its appearance", "Probably green in colour"],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "The passage describes the barbed wire as being 'faded by the sun and rain,' indicating that it has lost its original color and appearance due to weathering."
   },
   {
     "questionNumber": 8,
     "question": "------ They receive their regular clinical attention, this means that",
     "options": ["The animals are taken to the clinic regularly", "The animals are under constant observation", "The animals are given regular vaccination", "The animals have a doctor at the farm"],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "The phrase 'regular clinical attention' implies that the animals are given routine medical care, which typically includes vaccinations and health check-ups."
   },
   {
     "questionNumber": 9,
     "question": "The farmers who use the animal droppings from Tony's farm think that:",
     "options": ["Their harvest will increase", "Their crops will remain healthy", "Their farm will be inexpensive", "Their farm will be a model"],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "The farmers believe that using the animal droppings will make their farm a model."
   },
   {
     "questionNumber": 10,
     "question": "Tony's farm Manager can be described as",
     "options": ["a good imitator", "A religious person", "sympathetic individual", "A responsible worker"],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "The farmers believe that using the animal droppings will make their farm a model."
   },
   {
     "questionNumber": 11,
     "question": "find under each sentence the group of words that give the nearest meaning to the idiom\nHe killed <u>the goose that laid the golden eggs</u> when he decided to spend his capital on buying a car",
     "options": ["Sacrificed future profits to satisfy present needs", "was bad-natured", "Became a poor person", "Became an important person"],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "'Kill the goose that lays the golden eggs' means to destroy a source of steady income or future benefits for immediate gain."
   },
   {
     "questionNumber": 12,
     "question": "find under each sentence the group of words that give the nearest meaning to the idiom.\nI laughed up my sleeve as he told the tales of his exploits",
     "options": ["Was very pleased", "Was openly making fun of him", "Was secretly amused", "Laughed myself helpless"],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "'Laugh up one's sleeve' means to be secretly amused or to laugh silently without others knowing."
   },
   {
     "questionNumber": 13,

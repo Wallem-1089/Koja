@@ -1,0 +1,602 @@
+[
+  {
+    "questionNumber": 1,
+    "question": "Which of the following structures are present in both the epidermis and the dermis of the skin?",
+    "options": [
+      "Hair and sweat ducts",
+      "Fatty tissues and sweat glands",
+      "Hair and fatty tissues",
+      "Sweat glands and sweat ducts"
+    ],
+    "answerIndex": 0,
+    "explanation": "Both the epidermis and dermis contain hair follicles and sweat ducts. The epidermis is the outer layer of the skin, while the dermis is the inner layer that supports the epidermis and contains structures such as hair follicles, sweat glands, and blood vessels."
+  },
+  {
+    "questionNumber": 2,
+    "question": "The number of individuals of a species per unit area at a particular time is a",
+    "options": [
+      "Niche",
+      "Population density",
+      "Population",
+      "Community"
+    ],
+    "answerIndex": 1,
+    "explanation": "Population density is defined as the number of individuals of a species per unit area or volume."
+  },
+  {
+    "questionNumber": 3,
+    "question": "Cockroach has been found to carry germs of dangerous diseases such as",
+    "options": [
+      "AIDS, dysentery, cholera",
+      "Leprosy, dysentery, typhoid fever",
+      "Skin disease, heart attack, cholera",
+      "Diabetes, typhoid fever, AIDS"
+    ],
+    "answerIndex": 1,
+    "explanation": "Cockroaches are known vectors for diseases like leprosy, dysentery, and typhoid fever."
+  },
+  {
+    "questionNumber": 4,
+    "question": "Which of the following glands secretes a substance into the blood stream?",
+    "options": [
+      "Gastric glands",
+      "Salivary glands",
+      "Tear glands",
+      "Adrenal glands"
+    ],
+    "answerIndex": 3,
+    "explanation": "Adrenal glands are endocrine glands that secrete hormones directly into the bloodstream."
+  },
+  {
+    "questionNumber": 5,
+    "question": "Which of the following substances from the mother's blood diffuses through the placenta into the blood vessels of the foetus?",
+    "options": [
+      "Glucose and oxygen",
+      "Urea and Carbon (IV) oxide",
+      "Digested food and Carbon (IV) oxide",
+      "Carbon (IV) oxide and oxygen"
+    ],
+    "answerIndex": 0,
+    "explanation": "Glucose and oxygen diffuse from the mother's blood through the placenta to the foetus for nutrition and respiration."
+  },
+  {
+    "questionNumber": 6,
+    "question": "Which of the following is an abiotic factor?",
+    "options": [
+      "Precipitation",
+      "Grazing",
+      "Predation",
+      "Migration"
+    ],
+    "answerIndex": 0,
+    "explanation": "Precipitation is a non-living (abiotic) factor, while grazing, predation, and migration are biotic factors."
+  },
+  {
+    "questionNumber": 7,
+    "question": "To form ball and socket joint, the head of the humerus must fit into another structure in the scapula called the",
+    "options": [
+      "Acetabulum",
+      "Glenoid cavity",
+      "Patella",
+      "Olecranon fossa"
+    ],
+    "answerIndex": 1,
+    "explanation": "The glenoid cavity of the scapula articulates with the head of the humerus to form the ball and socket joint of the shoulder."
+  },
+  {
+    "questionNumber": 8,
+    "question": "All are examples of alkaloids except",
+    "options": [
+      "Morphine",
+      "Quinine",
+      "Cocaine",
+      "Cinnamom"
+    ],
+    "answerIndex": 3,
+    "explanation": "Morphine, quinine, and cocaine are alkaloids. Cinnamom (cinnamon) is not an alkaloid."
+  },
+  {
+    "questionNumber": 9,
+    "question": "Which of the following pairs of organelles are likely to be present in an actively respiring and photosynthesizing cell?",
+    "options": [
+      "Food vacuoles and contractile vacuole",
+      "Lysosome and ribosomes",
+      "Chloroplast and mitochondria",
+      "Golgi bodies and endoplasmic reticulum"
+    ],
+    "answerIndex": 2,
+    "explanation": "Chloroplasts are needed for photosynthesis and mitochondria for respiration in an actively respiring and photosynthesizing cell."
+  },
+  {
+    "questionNumber": 10,
+    "question": "Spermatogenesis and Oogenesis are both terms used to describe",
+    "options": [
+      "Mitosis",
+      "Gametogenesis",
+      "Meiosis",
+      "Implantation"
+    ],
+    "answerIndex": 1,
+    "explanation": "Spermatogenesis (sperm formation) and oogenesis (egg formation) are both types of gametogenesis."
+  },
+  {
+    "questionNumber": 11,
+    "question": "Which disease is sex-linked and mainly affects male offspring?",
+    "options": [
+      "Sickle cell anaemia",
+      "Haemophilia",
+      "Diabetes",
+      "Malaria"
+    ],
+    "answerIndex": 1,
+    "explanation": "Haemophilia is a sex-linked recessive disorder carried on the X chromosome and mainly affects males."
+  },
+  {
+    "questionNumber": 12,
+    "question": "A genetic make-up of an organism is described as its",
+    "options": [
+      "Phenotype",
+      "Genotype",
+      "Character",
+      "Chromosome"
+    ],
+    "answerIndex": 1,
+    "explanation": "Genotype refers to the genetic makeup or constitution of an organism."
+  },
+  {
+    "questionNumber": 13,
+    "question": "During blood transfusion, agglutination may occur as a result of the reaction between",
+    "options": [
+      "Similar antigens and antibodies",
+      "Contrasting antigens and antibodies",
+      "Two different antigens",
+      "Two different antibodies"
+    ],
+    "answerIndex": 0,
+    "explanation": "Agglutination occurs when similar antigens on the surface of red blood cells react with corresponding antibodies in the plasma, leading to clumping."
+  },
+  {
+    "questionNumber": 14,
+    "question": "Species can be defined as the group of organisms that",
+    "options": [
+      "Resemble each other and live in the same habitat",
+      "Are of common origin and are always found together",
+      "Resemble each other and can interbreed freely",
+      "Resemble each other and occupy the same niche"
+    ],
+    "answerIndex": 2,
+    "explanation": "A species is a group of organisms that resemble each other and can interbreed freely to produce fertile offspring."
+  },
+  {
+    "questionNumber": 15,
+    "question": "Which of the following represents the phenotypic ratio, when a plant Rr is crossed with another plant Rr assuming that the gene R for round seed is dominant and wrinkled r is recessive?",
+    "options": [
+      "1:2:1",
+      "2:2:1",
+      "3:2",
+      "3:1"
+    ],
+    "answerIndex": 3,
+    "explanation": "Rr x Rr gives genotypic ratio 1:2:1 (RR:Rr:rr) and phenotypic ratio 3:1 (round:wrinkled)."
+  },
+  {
+    "questionNumber": 16,
+    "question": "The theory that new organs or characteristics develop in organisms when there is a need for them was postulated by",
+    "options": [
+      "Charles Darwin",
+      "Jean Lamarck",
+      "Gregor Mendel",
+      "Wallace"
+    ],
+    "answerIndex": 0,
+    "explanation": "The theory of evolution by natural selection, which suggests that new organs or characteristics develop in response to environmental needs, was postulated by Charles Darwin."
+  },
+  {
+    "questionNumber": 17,
+    "question": "Which of the following parts of the mammalian brain is involved in taking the decision to run rather than walk?",
+    "options": [
+      "Cerebellum",
+      "Medulla oblongata",
+      "Cranial nerves",
+      "Cerebrum"
+    ],
+    "answerIndex": 3,
+    "explanation": "The cerebrum is responsible for conscious decision-making and voluntary actions like deciding to run."
+  },
+  {
+    "questionNumber": 18,
+    "question": "In testing for a reducing sugar, the food substance is usually warmed with",
+    "options": [
+      "Sulphuric acid",
+      "Million's reagent",
+      "Sudan (III)",
+      "Benedict's solution"
+    ],
+    "answerIndex": 3,
+    "explanation": "Benedict's solution is used to test for reducing sugars, and the mixture is warmed in a water bath."
+  },
+  {
+    "questionNumber": 19,
+    "question": "Which of the following statements about the circulation of blood is not correct?",
+    "options": [
+      "Deoxygenated blood flows into the heart through the vena cavae",
+      "Blood is pumped out of the heart through the aorta",
+      "Oxygenated blood from the lungs is carried to the left auricle",
+      "Oxygenated blood enters the lungs through the pulmonary vein"
+    ],
+    "answerIndex": 3,
+    "explanation": "Oxygenated blood enters the lungs through the pulmonary artery, not the pulmonary vein. The pulmonary vein carries oxygenated blood from the lungs to the left atrium of the heart."
+  },
+  {
+    "questionNumber": 20,
+    "question": "The enzyme that acts on milk in the stomach is",
+    "options": [
+      "Invertase",
+      "trypsin",
+      "Diastase",
+      "rennin"
+    ],
+    "answerIndex": 3,
+    "explanation": "Rennin (also called chymosin) is the enzyme in the stomach that coagulates milk protein (casein)."
+  },
+  {
+    "questionNumber": 21,
+    "question": "Elements P, Q, R, S, have 6, 11, 15, and 17 electrons respectively, therefore",
+    "options": [
+      "Q will form a covalent bond with S",
+      "Q will form an electrovalent bond with S",
+      "R will form an electrovalent bond with S",
+      "Q will form a covalent bond with R"
+    ],
+    "answerIndex": 1,
+    "explanation": "Q (11 electrons = Na) is a metal, S (17 electrons = Cl) is a non-metal. They form an electrovalent (ionic) bond."
+  },
+  {
+    "questionNumber": 22,
+    "question": "The empirical formula of an oxide of nitrogen containing 30.4 percent of nitrogen is",
+    "options": [
+      "N₂O₃",
+      "NO",
+      "NO₂",
+      "N₂O"
+    ],
+    "answerIndex": 2,
+    "explanation": "Assume 100g: N=30.4g (30.4/14=2.17 mol), O=69.6g (69.6/16=4.35 mol). Ratio N:O = 2.17:4.35 = 1:2 → NO₂."
+  },
+  {
+    "questionNumber": 23,
+    "question": "Given the mean atomic mass of chlorine prepared in the laboratory to be 35.5 and assuming that chlorine contains two isotopes of mass number 35 and 37, what is the percentage composition of the isotope of mass number 35?",
+    "options": [
+      "75",
+      "20",
+      "50",
+      "25"
+    ],
+    "answerIndex": 0,
+    "explanation": "Let x = % of Cl-35. Then ($x$ x 35 + (100-$x$) x37)/100 = 35.5 → 35$x$ + 3700 - 37$x$ = 3550 → -2$x$ = -150 → $x$ = 75%."
+  },
+  {
+    "questionNumber": 24,
+    "question": "Which of the following types of reactions takes place between C₂H₄ and halogens?",
+    "options": [
+      "Addition",
+      "Substitution",
+      "Polymerization",
+      "Oxidation"
+    ],
+    "answerIndex": 0,
+    "explanation": "Alkenes like C₂H₄ undergo addition reactions with halogens (e.g., C₂H₄ + Br₂ → C₂H₄Br₂)."
+  },
+  {
+    "questionNumber": 25,
+    "question": "Water is poured over a white solid and a colourless neutral gas is evolved which burns with a sooty flame. The white solid is",
+    "options": [
+      "Calcium",
+      "Calcium Oxide",
+      "Calcium Carbide",
+      "Sodium peroxide"
+    ],
+    "answerIndex": 2,
+    "explanation": "Calcium carbide (CaC₂) reacts with water to produce acetylene (C₂H₂), which burns with a sooty flame."
+  },
+  {
+    "questionNumber": 26,
+    "question": "The reaction Mg + H₂O → MgO + H₂ takes place only in the presence of",
+    "options": [
+      "Excess Mg ribbon",
+      "Excess cold water",
+      "Very hot water",
+      "Steam"
+    ],
+    "answerIndex": 3,
+    "explanation": "Magnesium reacts with steam (not liquid water) to produce magnesium oxide and hydrogen gas."
+  },
+  {
+    "questionNumber": 27,
+    "question": "Increasing the pressure of a gas",
+    "options": [
+      "Lowers the average kinetic energy of the molecules",
+      "Decreases the density of the gas",
+      "Decreases the temperature of the gas",
+      "Increases the temperature of the gas"
+    ],
+    "answerIndex": 3,
+    "explanation": "According to Gay-Lussac's law, increasing pressure of a gas at constant volume increases its temperature."
+  },
+  {
+    "questionNumber": 28,
+    "question": "Which of the following solids will leave a black residue after being heated strongly?",
+    "options": [
+      "Iron (II) trioxonitrate (V)",
+      "Iron (II) trioxosulphate (IV)",
+      "Copper (II) trioxonitrate (V)",
+      "Calcium trioxocarbonate (IV)"
+    ],
+    "answerIndex": 2,
+    "explanation": "Copper(II) nitrate decomposes on heating to leave black copper(II) oxide residue."
+  },
+  { 
+    "questionNumber": 29,
+    "question": "Which of the following will undergo addition reaction?",
+    "options": [
+      "Butane",
+      "Pentane",
+      "tetrachloromethane",
+      "tetrachloromethanol"
+    ],
+    "answerIndex": 0,
+    "explanation": "Alkenes and alkynes undergo addition reactions. Butane is an alkane (saturated) and does not undergo addition reactions under normal conditions. The question appears to have incomplete options."
+  },
+  {
+    "questionNumber": 30,
+    "question": "The scum formed when soap is mixed with hard water could be",
+    "options": [
+      "Calcium hydrogen trioxocarbonate (IV)",
+      "Propane - 1,2,3 - triol",
+      "Calcium hydrogen trioxocarbonate (IV)",
+      "Magnesium tetraoxosulphate (VI)"
+    ],
+    "answerIndex": 3,
+    "explanation": "Scum formed in hard water is calcium or magnesium salts of fatty acids (soap scum). Magnesium tetraoxosulphate (VI) is magnesium sulfate, which contributes to hardness."
+  },
+  {
+    "questionNumber": 31,
+    "question": "The headquarters of the World Health Organization is located in which of the following?",
+    "options": [
+      "Geneva",
+      "Zurich",
+      "New York",
+      "Madrid"
+    ],
+    "answerIndex": 0,
+    "explanation": "The headquarters of WHO is located in Geneva, Switzerland. Neither New York nor Madrid is correct; however, New York is the headquarters of the UN."
+  },
+  {
+    "questionNumber": 32,
+    "question": "The Secretary General of the United Nations is one of the following",
+    "options": [
+      "Kofi Annan",
+      "Ban Ki-moon",
+      "Henry Kissinger",
+      "Ken Bank Annan"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ban Ki-moon served as UN Secretary-General from 2007 to 2016."
+  },
+  {
+    "questionNumber": 33,
+    "question": "Nigeria became a Republic in",
+    "options": [
+      "1960",
+      "1964",
+      "1963",
+      "1962"
+    ],
+    "answerIndex": 2,
+    "explanation": "Nigeria became a republic on October 1, 1963."
+  },
+  {
+    "questionNumber": 34,
+    "question": "A man stands on a spring scale placed in a lift. The lift descends at constant velocity as a result, the scale reads a weight",
+    "options": [
+      "greater than the weight of the man",
+      "The same as the weight of the man",
+      "Of zero",
+      "Less than the weight of the man"
+    ],
+    "answerIndex": 1,
+    "explanation": "At constant velocity, acceleration is zero, so the scale reads the true weight (normal force equals weight)."
+  },
+  {
+    "questionNumber": 35,
+    "question": "A load of 5N gives an extension of 0.56cm in a wire which obeys Hooke's Law. What is the extension caused by a load of 20N?",
+    "options": [
+      "2.14cm",
+      "2.24cm",
+      "1.12cm",
+      "2.52cm"
+    ],
+    "answerIndex": 1,
+    "explanation": "F ∝ e (Hooke's Law). e₂ = e₁ x (F₂/F₁) = 0.56 x (20/5) = 0.56 x 4 = 2.24cm."
+  },
+  {
+    "questionNumber": 36,
+    "question": "In what range of temperature is the expansion of water anomalous?",
+    "options": [
+      "+208°C",
+      "-80°C to 76°C",
+      "+96°C to 100°C",
+      "-4°C to 0°C"
+    ],
+    "answerIndex": 3,
+    "explanation": "Water shows anomalous expansion between 0°C and 4°C (or -4°C to 0°C for ice formation)."
+  },
+  {
+    "questionNumber": 37,
+    "question": "Change of state is accompanied by change of",
+    "options": [
+      "Temperature",
+      "Volume and heat content",
+      "Temperature and volume",
+      "Volume"
+    ],
+    "answerIndex": 1,
+    "explanation": "During a change of state, temperature remains constant, but volume and heat content (internal energy) change."
+  },
+  {
+    "questionNumber": 38,
+    "question": "A metal cube of volume V and linear expansivity $\\alpha$ is heated through a temperature rise of T. The increase in volume of the cube is",
+    "options": [
+      "$\\alpha VT/3$",
+      "$2\\alpha VT$",
+      "$3\\alpha VT$",
+      "$\\alpha VT$"
+    ],
+    "answerIndex": 2,
+    "explanation": "Volume expansivity $\\gamma = 3\\alpha$. Increase in volume ΔV = $\\gamma VT = 3\\alpha VT.$"
+  },
+  {
+    "questionNumber": 39,
+    "question": "Which of the following arrangements gives the electromagnetic radiation in their ascending order of wavelength",
+    "options": [
+      "radio waves, ultraviolent rays, x-rays, $\\gamma$ rays",
+      "$\\gamma$ rays, x-rays, ultraviolent rays, radio waves",
+      "x-rays, $\\gamma$ rays, radio waves, ultraviolent rays",
+      "ultraviolent rays, $\\gamma$ rays, x-rays, radio waves"
+    ],
+    "answerIndex": 1,
+    "explanation": "The electromagnetic spectrum in ascending order of wavelength is: $\\gamma$ rays, x-rays, ultraviolent rays, radio waves."
+  },
+  {
+    "questionNumber": 40,
+    "question": "Which of the following is used to slow down fast moving neutrons in a nuclear reactor",
+    "options": [
+      "concrete shield",
+      "carbon dioxide gas",
+      "boron rods",
+      "graphite block"
+    ],
+    "answerIndex": 3,
+    "explanation": "Graphite blocks are used as moderators in nuclear reactors to slow down fast-moving neutrons, allowing for a sustained nuclear chain reaction."
+  },
+  {
+    "questionNumber": 41,
+    "question": "X is directly proportional to y and inversely proportional to z. If x = 9 when y=24 and z=8. what is the value of x when y=5 and z=6",
+    "options": [
+      "5/6",
+      "11",
+      "33/5",
+      "2$\\frac{1}{2}$"
+    ],
+    "answerIndex": 3,
+    "explanation": "Since x is directly proportional to y and inversely proportional to z, we can express this relationship as x = k * (y/z), where k is the constant of proportionality. First, find k: 9 = k * (24/8) => 9 = k * 3 => k = 3. Now, find x when y=5 and z=6: x = 3 * (5/6) = 15/6 = 5/2 = 2$\\frac{1}{2}$."
+  },
+  {
+    "questionNumber": 42,
+    "question": "If 3x = 3/9, then the value of x is",
+    "options": [
+      "3/4",
+      "4/3",
+      "1/3",
+      "1/9"
+    ],
+    "answerIndex": 3,
+    "explanation": "3x = 3/9 => x = 1/9"
+  },
+  {
+    "questionNumber": 43,
+    "question": "find the missing numerator\n $\\frac{5}{x + 1}$ - $\\frac{3}{x - 1}$ - $\\frac{7x - 1}{x^2 - 1}$",
+    "options": [
+      "$\\frac{1}{x + 1}$",
+      "$\\frac{1}{x + 2}$",
+      "$\\frac{1}{x + 3}$",
+      "$\\frac{1}{x + 4}$"
+    ],
+    "answerIndex": 0,
+    "explanation": "To find the missing numerator, we need to combine the fractions on the left-hand side. The common denominator is (x + 1)(x - 1) = x^2 - 1."
+  },
+  {
+    "questionNumber": 44,
+    "question": "Solve the following equation 4x-3x = 3x+y = 2y+5x - 12 ",
+    "options": [
+      "x = 5, y = 2",
+      "x = 2, y = 5",
+      "x = -2, y = -5",
+      "x = -6, y = 12"
+    ],
+    "answerIndex": 3,
+    "explanation": "Simplifying the equation: 4x - 3x = x and 3x + y = 2y + 5x - 12. From the first part, we get x = 0. Substituting x = 0 into the second part: y = 2y - 12 => -y = -12 => y = 12."
+  },
+  {
+    "questionNumber": 45,
+    "question": "if x = 1 is a root of the equation, $x^3-2x^2-5x+6$ find the other roots",
+    "options": [
+      "-3 and 2",
+      "-2 and 2",
+      "3 and -2",
+      "1 and 3"
+    ],
+    "answerIndex": 2,
+    "explanation": "Since x = 1 is a root of the equation $x^3-2x^2-5x+6 = 0$, we can factor out (x - 1). Performing polynomial division or using synthetic division, we get $(x - 1)(x^2 - x - 6) = 0$. Factoring the quadratic, we have $(x - 1)(x - 3)(x + 2) = 0$. Therefore, the other roots are x = 3 and x = -2."
+  },
+  {
+    "questionNumber": 46,
+    "question": "If x is jointly proportional to the cube of y and the fourth power of z. In what ratio is x increased or decreased when y is halved and z is doubled",
+    "options": [
+      "4:1 increase",
+      "2:1 increase",
+      "1:4 increase",
+      "1:1 no change"
+    ],
+    "answerIndex": 1,
+    "explanation": "Since x is jointly proportional to the cube of y and the fourth power of z, we can express this relationship as x = k * (y^3 * z^4), where k is the constant of proportionality. When y is halved and z is doubled, the new value of x becomes x' = k * ((y/2)^3 * (2z)^4) = k * (y^3/8 * 16z^4) = 2k * (y^3 * z^4). Therefore, x is increased by a ratio of 2:1."
+  },
+  {
+    "questionNumber": 47,
+    "question": "One interior angle of a convex hexagon is 1700 and each of the remaining interior angles is equal to $x^o$ find x",
+    "options": [
+      "$120^0$",
+      "$110^0$",
+      "$105^0$",
+      "$102^0$"
+    ],
+    "answerIndex": 1,
+    "explanation": "The sum of the interior angles of a hexagon is (6-2) * 180° = 720°. If one angle is 170°, the sum of the remaining five angles is 720° - 170° = 550°. Since each of the remaining angles is equal to x, we have 5x = 550° => x = 110°."
+  },
+  {
+    "questionNumber": 48,
+    "question": "List all integers satisfying the inequality -2 < 2x-6 < 4",
+    "options": [
+      "2,3,4,5",
+      "2,3,4",
+      "2,5",
+      "3,4,5"
+    ],
+    "answerIndex": 1,
+    "explanation": "Solving the inequality: -2 < 2x - 6 < 4 => 4 < 2x < 10 => 2 < x < 5. The integers satisfying this are 3, 4."
+  },
+  {
+    "questionNumber": 49,
+    "question": "If the quadratic function $3x^2 - 7x + R$ is a perfect square, find R",
+    "options": [
+      "49/24",
+      "49/3",
+      "49/12",
+      "49/36"
+    ],
+    "answerIndex": 2,
+    "explanation": "For a quadratic function $ax^2 + bx + c$ to be a perfect square, the discriminant must be zero. The discriminant is given by $D = b^2 - 4ac$. Here, $a = 3$, $b = -7$, and $c = R$. Setting the discriminant to zero:"
+  },
+  {
+    "questionNumber": 50,
+    "question": "The bearing of a bird on a tree from a hunter on the ground is $N72^0E$. What is the bearing of the hunter from the bird?",
+    "options": [
+      "$18^0W$",
+      "$S72^0W$",
+      "$S72^0E$",
+      "$S27^0E$"
+    ],
+    "answerIndex": 1,
+    "explanation": "The bearing of the bird from the hunter is N72°E, which means 72° east of north. To find the bearing of the hunter from the bird, we need to reverse the direction. The opposite direction would be S72°W, which is 72° west of south."
+  }
+]

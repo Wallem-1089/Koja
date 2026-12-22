@@ -1,0 +1,423 @@
+[
+    {
+    "questionNumber": 16,
+    "question": "When a glowing splint is inserted in the mouth of a Jar containing gas the splint is extinguished. The gas gives a white precipitate when passing into barium hydroxide. The gas is a.",
+    "options": [
+      "methane",
+      "hydrogen chloride",
+      "hydrogen",
+      "carbon dioxide"
+    ],
+    "answerIndex": 3,
+    "explanation": "Carbon dioxide ($CO_2$) does not support combustion (extinguishing the splint) and reacts with alkaline earth hydroxides like barium hydroxide to form insoluble white carbonates ($BaCO_3$)."
+  },
+  {
+    "questionNumber": 17,
+    "question": "1.00g of the oxide of a metal X, (Atomic mass = 64) gave 0.80g of the metal when reduced with hydrogen. The formula of the oxide is?",
+    "options": [
+      "X₂O",
+      "XO",
+      "XO₂",
+      "X₂O₃"
+    ],
+    "answerIndex": 1,
+    "explanation": "Mass of metal = 0.80g, so Mass of oxygen = 1.00g - 0.80g = 0.20g. Moles of metal = $0.80 / 64 = 0.0125$. Moles of oxygen = $0.20 / 16 = 0.0125$. The molar ratio is $1:1$, yielding $XO$."
+  },
+  {
+    "questionNumber": 18,
+    "question": "The ratio of the number of molecules in 2g of hydrogen to that in 16g of oxygen is?",
+    "options": [
+      "2:1",
+      "1:1",
+      "1:2",
+      "1:8"
+    ],
+    "answerIndex": 0,
+    "explanation": "Moles of $H_2 = 2 / 2 = 1$ mole, Moles of $O_2 = 16 / 32 = 0.5$ moles. The ratio of molecules is the same as the ratio of moles, which is $1:0.5 = 2:1$."
+  },
+  {
+    "questionNumber": 19,
+    "question": "Which of the following statements applies during the electrolysis of sodium hydroxide solution using platinum electrodes?",
+    "options": [
+      "Na⁺ ions are discharged at the cathode",
+      "hydrogen ions are discharged at the anode",
+      "the concentration of sodium hydroxide decreases at the cathode compartment",
+      "the concentration of sodium hydroxide increases at the cathode only"
+    ],
+    "answerIndex": 3,
+    "explanation": "During the electrolysis of aqueous $NaOH$, $H^+$ ions are preferentially discharged at the cathode yielding $H_2$ gas, leaving excess $OH^-$ behind, which locally increases the alkalinity/$NaOH$ concentration around the cathode."
+  },
+  {
+    "questionNumber": 20,
+    "question": "In the redox reaction 2Fe²⁺ + Cl₂ → 2Fe³⁺ + Cl⁻",
+    "options": [
+      "Cl₂ is reduced because it has lost electrons",
+      "Cl₂ is reduced because its oxidation number has decreased",
+      "Cl₂ is reduced because its molecule is changes to the ions",
+      "Cl₂ is reduced because it has lost electrons"
+    ],
+    "answerIndex": 1,
+    "explanation": "Chlorine gas ($Cl_2$) starts with an oxidation state of 0 and drops to -1 in the chloride ion ($Cl^-$). Reduction is explicitly defined as a decrease in oxidation number."
+  },
+  {
+    "questionNumber": 21,
+    "question": "If hydrogen sulphide gas is passed into a solution of a pure iron chloride, a yellow deposit appears. If the deposit is filtered, a pale green solution is left behind, the pale green solution is a.",
+    "options": [
+      "dilute sulphuric acid",
+      "dilute hydrochloric acid",
+      "unreacted hydrogen sulphide in water",
+      "iron (ii) chloride"
+    ],
+    "answerIndex": 3,
+    "explanation": "$H_2S$ reduces yellow-colored Iron(III) chloride ($FC_3$) to pale-green Iron(II) chloride ($FeCl_2$), precipitating yellow elemental sulfur deposit solids."
+  },
+  {
+    "questionNumber": 22,
+    "question": "You are provided with five gas jars containing SO₂, CO₂, H₂, CO and NO respectively; select a test from A to D which will identify any one of the gases completely?",
+    "options": [
+      "Pass each gas into lime water",
+      "pass each gas into water and test with litmus paper",
+      "pass each gas into concentrated sulphuric acid",
+      "expose each gas to fumes of hydrogen chloride"
+    ],
+    "answerIndex": 0,
+    "explanation": "Passing the gases into lime water provides a unique positive identification for $CO_2$ by turning it milky, distinguishing it uniquely from $H_2$, $CO$, and $NO$."
+  },
+  {
+    "questionNumber": 23,
+    "question": "3C(s) + 2Fe₂O₃(s) → 4Fe(s) + 3CO₂(g); ΔH = 46.0kJ. the reaction above is a.",
+    "options": [
+      "adiabatic",
+      "isobaric",
+      "endothermic",
+      "exothermic"
+    ],
+    "answerIndex": 2,
+    "explanation": "A positive enthalpy change ($+46.0\\text{kJ}$) represents a thermodynamic state where heat energy is absorbed, which is defined as an endothermic reaction."
+  },
+  {
+    "questionNumber": 24,
+    "question": "An endothermic reaction is one during which heat is _______ and can be represented by the symbol _______. Which of the following combinations can be used accurately to complete the above definition?",
+    "options": [
+      "liberated, -ΔH",
+      "liberated, +ΔH",
+      "absorbed, -ΔH",
+      "absorbed, +ΔH"
+    ],
+    "answerIndex": 3,
+    "explanation": "Endothermic processes require heat to be absorbed from the surroundings, resulting in a positive change in enthalpy ($+\\Delta H$)."
+  },
+  {
+    "questionNumber": 25,
+    "question": "N₂(g) + O₂(g) ⇌ 2NO(g) in the reaction, an increase in the total pressure will?",
+    "options": [
+      "cause less nitrogen to be produced in the equilibrium mixture",
+      "cause less nitric oxide to be produced in the equilibrium mixture",
+      "cause more nitric oxide to be produced in the equilibrium mixture",
+      "have no effect"
+    ],
+    "answerIndex": 3,
+    "explanation": "There are 2 moles of gaseous reactants ($1\\text{ N}_2 + 1\\text{ O}_2$) and 2 moles of gaseous products ($2\\text{ NO}$). Because the total change in gas moles $\\Delta n_g = 0$, changes in pressure have no shift effect on the equilibrium state."
+  },
+  {
+    "questionNumber": 26,
+    "question": "Which of these is the terminal portion of the alimentary canal of a mammal",
+    "options": [
+      "oesophagus",
+      "stomach",
+      "rectum",
+      "colon"
+    ],
+    "answerIndex": 2,
+    "explanation": "The rectum acts as the final storage area and terminal portion of the large intestine/alimentary tract before waste excretion via the anal canal."
+  },
+  {
+    "questionNumber": 27,
+    "question": "The hepatic portal veins is characterized by",
+    "options": [
+      "beginning and ending with capillaries",
+      "connecting the liver and kidney",
+      "carrying deoxygenated wood",
+      "ending with large capillaries"
+    ],
+    "answerIndex": 0,
+    "explanation": "Portal veins are uniquely defined as vascular blood channels that originate in capillary beds (the villi of the intestines) and terminate directly into another capillary system network (the hepatic sinusoids of the liver)."
+  },
+  {
+    "questionNumber": 28,
+    "question": "Root hairs have their origin from",
+    "options": [
+      "endodermis",
+      "pericycle",
+      "cortex",
+      "epidermis"
+    ],
+    "answerIndex": 3,
+    "explanation": "Root hairs are lateral cellular extensions originating directly from specialized trichoblast cells in the outermost epidermal layer (the epidermis) of the root."
+  },
+  {
+    "questionNumber": 29,
+    "question": "The function of lenticle a. to remove excess water in the plant b. to absorb water from the atmosphere c. for gaseous exchange d. to absorb light",
+    "options": [
+      "to remove excess water in the plant",
+      "to absorb water from the atmosphere",
+      "for gaseous exchange",
+      "to absorb light"
+    ],
+    "answerIndex": 2,
+    "explanation": "Lenticels are porous tissue structures present on woody stems and roots that function primarily to facilitate direct gas exchange between internal tissues and the atmosphere."
+  },
+  {
+    "questionNumber": 30,
+    "question": "In anaerobic respiration, glucose is converted to one of the following",
+    "options": [
+      "CO₂ and H₂O",
+      "CO₂ only",
+      "CO₂ and alcohol",
+      "alcohol and H₂O"
+    ],
+    "answerIndex": 2,
+    "explanation": "In anaerobic plant or yeast fermentation systems, glucose metabolism yields ethanol (alcohol) and carbon dioxide ($CO_2$) without utilizing oxygen gas lines."
+  },
+  {
+    "questionNumber": 31,
+    "question": "Which one of the following is not an excretory product",
+    "options": [
+      "urine",
+      "sweat",
+      "faeces",
+      "salts"
+    ],
+    "answerIndex": 2,
+    "explanation": "Faeces are structural egested metabolic residues composed of undigested food material solid wastes, which constitutes egestion, rather than chemical cellular metabolic excretion products."
+  },
+  {
+    "questionNumber": 32,
+    "question": "Insects show considerable powers of water conservation. This is due to the fact that",
+    "options": [
+      "the continuous cuticle is impregnated with tanned proteins",
+      "nitrogenous waste is eliminated as urea",
+      "chitin is impermeable to water",
+      "the malpighian tubules are impermeable to water"
+    ],
+    "answerIndex": 2,
+    "explanation": "The epicuticular exoskeleton framework of insects is composed of chitin polymers bound to lipids/waxes that are highly hydrophobic and waterproof, drastically reducing trans-exoskeletal water loss."
+  },
+  {
+    "questionNumber": 33,
+    "question": "Which of the structures listed below is peculiar to the axis vertebra",
+    "options": [
+      "Odontoid process",
+      "anterior Zygapophysis",
+      "Posterior Zygapophysis",
+      "Laternal spine"
+    ],
+    "answerIndex": 0,
+    "explanation": "The odontoid process (or dens) is a prominent, tooth-like upward projection projection unique to the second cervical vertebra (the axis)."
+  },
+  {
+    "questionNumber": 34,
+    "question": "The joint between the atlas and axis vertebrates allows for",
+    "options": [
+      "rotary movement only",
+      "up ad down or nodding movement only",
+      "rotating and nodding movement",
+      "no movement at all"
+    ],
+    "answerIndex": 0,
+    "explanation": "The atlanto-axial pivot joint allows for rotational 'no' head movements; the nodding 'yes' movement is managed by the atlanto-occipital joint above it."
+  },
+  {
+    "questionNumber": 35,
+    "question": "The centre which controls respiratory activities in the mammalian forcum is the",
+    "options": [
+      "cerebrum",
+      "olfactory lobes connected",
+      "pituitary organ",
+      "medulla"
+    ],
+    "answerIndex": 3,
+    "explanation": "The rhythmic coordination of involuntary biological breathing patterns is strictly controlled by neural centers located inside the medulla oblongata."
+  },
+  {
+    "questionNumber": 36,
+    "question": "Calculate the power rating of an immersion heater used for 10minutes to increase the temperature of 10kg of water by 15k (specific heat capacity of water = 4200JKg⁻¹k⁻¹)",
+    "options": [
+      "100w",
+      "105w",
+      "1050w",
+      "200w"
+    ],
+    "answerIndex": 2,
+    "explanation": "Heat energy required $Q = mc\\Delta\\theta = 10 \\times 4200 \\times 15 = 630000\\text{ J}$. Time $t = 10\\text{ minutes} = 600\\text{ seconds}$. $\\text{Power} = Q / t = 630000 / 600 = 1050\\text{ W}$."
+  },
+  {
+    "questionNumber": 37,
+    "question": "The velocity ratio of a machine is 5 and its efficiency is 75%. What effort would be needed to lift a load of 150N with the machine?",
+    "options": [
+      "50N",
+      "40N",
+      "30N",
+      "20N"
+    ],
+    "answerIndex": 2,
+    "explanation": "$\\text{Efficiency} = (\\text{Mechanical Advantage} / \\text{Velocity Ratio}) \\times 100\\% \\implies 0.75 = \\text{MA} / 5 \\implies \\text{MA} = 3.75$. Since $\\text{MA} = \\text{Load} / \\text{Effort} \\implies 3.75 = 150 / \\text{Effort} \\implies \\text{Effort} = 150 / 3.75 = 40\\text{N}$."
+  },
+  {
+    "questionNumber": 38,
+    "question": "A 100Kg elevator is descending vertically with an acceleration of 1.0ms⁻². If the acceleration due to gravity is 10ms⁻², the tension in the suspending cable is",
+    "options": [
+      "1.0N",
+      "10N",
+      "900N",
+      "1100N"
+    ],
+    "answerIndex": 2,
+    "explanation": "For a downward accelerating object: $mg - T = ma \\implies T = m(g - a) = 100 \\times (10 - 1) = 100 \\times 9 = 900\\text{ N}$."
+  },
+  {
+    "questionNumber": 39,
+    "question": "An arrow of mass 0.3kg is fired with a velocity of 100m/s into a wooden block of mass 0.7kg. Calculate the final K.E after impact, given that the wooden block can freely move.",
+    "options": [
+      "50J",
+      "640J",
+      "100J",
+      "450J"
+    ],
+    "answerIndex": 3,
+    "explanation": "By conservation of momentum: $m_1v_1 = (m_1 + m_2)V \\implies 0.3 \\times 100 = (0.3 + 0.7)V \\implies 30 = 1V \\implies V = 30\\text{ m/s}$. Final Kinetic Energy = $\\frac{1}{2}(m_1 + m_2)V^2 = \\frac{1}{2}(1.0)(30)^2 = \\frac{1}{2} \\times 900 = 450\\text{ J}$."
+  },
+  {
+    "questionNumber": 40,
+    "question": "A body of mass 2kg moving vertically upwards has its velocity increased uniformly from 10ms⁻¹ to 40ms⁻¹ in 4s. neglecting air resistance, calculate the upward vertical force acting on the body. (g=10ms⁻²)",
+    "options": [
+      "15N",
+      "20N",
+      "35N",
+      "40N"
+    ],
+    "answerIndex": 0,
+    "explanation": "Acceleration a = (v - u) / t = (40 - 10) / 4 = 30 / 4 = 7.5$\\text{ m/s²}$. The net force $F_{net} = ma = 2 \\times 7.5 = 15\\text{ N}$. The weight of the body $W = mg = 2 \\times 10 = 20\\text{ N}$. The total upward force $F_{up} = F_{net} + W = 15 + 20 = 35\\text{ N}$."
+  },
+  {
+    "questionNumber": 41,
+    "question": "A simple pendulum with a period of 2.0s has its length doubled. Its new period is",
+    "options": [
+      "1.00s",
+      "1.41s",
+      "0.35s",
+      "2.83s"
+    ],
+    "answerIndex": 3,
+    "explanation": "The relationship for a pendulum period is $T \\propto \\sqrt{L}$. If $L$ doubles, the new period $T' = T \\times \\sqrt{2} = 2.0 \\times 1.414 = 2.828\\text{ s}$."
+  },
+  {
+    "questionNumber": 42,
+    "question": "If a wheel 1.2m in diameter rotates at one revolution per second, calculate the velocity of the wheel.",
+    "options": [
+      "3.6ms⁻¹",
+      "3.8ms⁻¹",
+      "4.0ms⁻¹",
+      "7.5ms⁻¹"
+    ],
+    "answerIndex": 1,
+    "explanation": "The circumference of the wheel $C = \\pi d = \\pi \\times 1.2 = 3.7699\\text{ m}$. Since it completes one revolution per second, the linear velocity $v = C / T = 3.7699 / 1 = 3.7699\\text{ m/s} \\approx 3.8\\text{ m/s}$."
+  },
+  {
+    "questionNumber": 43,
+    "question": "If a spherical metal bob of radius 3cm is fully immersed in a cylinder containing water and the water rises by 1cm. what is the radius of the cylinder",
+    "options": [
+      "12cm",
+      "1cm",
+      "3cm",
+      "6cm"
+    ],
+    "answerIndex": 3,
+    "explanation": "Volume of displaced water = Volume of sphere $\\implies \\pi r_c^2 h = \\frac{4}{3}\\pi r_s^3 \\implies r_c^2 (1) = \\frac{4}{3} \\times 3^3 = 4 \\times 9 = 36 \\implies r_c = 6\\text{ cm}$."
+  },
+  {
+    "questionNumber": 44,
+    "image":"assets/images/tension_one.png",
+    "question": "What is the value of T in the figure above",
+    "options": [
+      {"text": "10N", "image": ""},
+      {"text": "11.8N", "image": ""},
+      {"text": "20N", "image": ""},
+      {"text": "40N", "image": ""}
+    ],
+    "answerIndex": 2,
+    "explanation": "The diagram displays a symmetrical static rope supporting a weight of 20N with angles of $30^\\circ$ relative to the horizontal line. Resolving vertically: $2T \\sin(30^\\circ) = 20 \\implies 2T (0.5) = 20 \\implies T = 20\\text{ N}$."
+  },
+  {
+    "questionNumber": 45,
+    "question": "Calculate the time in which 4.8kJ of energy would be expended when an electric heater of resistance $1.8 \\times 10^3Ω$ is used on a 240v mains supply.",
+    "options": [
+      "50s",
+      "70s",
+      "150s",
+      "140s"
+    ],
+    "answerIndex": 2,
+    "explanation": "Using the formula $E = V^2t/R$, we have $4800 = (240)^2t/(1.8 \\times 10^3)$. Solving for $t$: $t = 4800 \\times 1.8 \\times 10^3 / (240)^2 = 150\\text{ s}$."
+  },
+  {
+    "questionNumber": 46,
+    "question": "Evaluate ∫₂³ (x² - 2x) dx",
+    "options": [
+      "4",
+      "2",
+      "4/3",
+      "1/3"
+    ],
+    "answerIndex": 2,
+    "explanation": "The indefinite integral is $[\\frac{x^3}{3} - x^2]$. Evaluating from 2 to 3: $(\\frac{27}{3} - 9) - (\\frac{8}{3} - 4) = (9 - 9) - (2.667 - 4) = 0 - (-1.333) = 1.333 = 4/3$."
+  },
+  {
+    "questionNumber": 47,
+    "question": "Integrate (1-x)/x³ with respect to x.",
+    "options": [
+      "(x - x²)/x⁴",
+      "4/x⁴ - 3/x³ + K",
+      "1/x - 1/(2x²) + K",
+      "1/(3x²) - 1/(2x) + K"
+    ],
+    "answerIndex": 2,
+    "explanation": "Rewrite the integrand: $(1-x)/x^3 = 1/x^3 - x/x^3 = x^{-3} - x^{-2}$. Integrate term by term: $\\int x^{-3} dx = -1/(2x^2)$ and $\\int -x^{-2} dx = 1/x$. Therefore, the integral is $1/x - 1/(2x^2) + K$."
+  },
+  {
+    "questionNumber": 48,
+    "question": "If y = x sin x, find dy/dx when x = π/2",
+    "options": [
+      "a. -π/2",
+      "-1",
+      "1",
+      "π/2"
+    ],
+    "answerIndex": 2,
+    "explanation": "Using Product Rule: $dy/dx = \\sin x + x\\cos x$. Plugging in $x = \\pi/2$: $\\sin(\\pi/2) + (\\pi/2)\\cos(\\pi/2) = 1 + (\\pi/2)(0) = 1$."
+  },
+  {
+    "questionNumber": 49,
+    "question": "If $\\begin{bmatrix} 3 & 1 \\\\ 2 & x \\end{bmatrix}$ $\\begin{bmatrix} 2 \\\\ 3 \\end{bmatrix} = \\begin{bmatrix} y \\\\ 10 \\end{bmatrix}$ find x and y",
+    "options": [
+      "2,9",
+      "6,9",
+      "2,8",
+      "9,2"
+    ],
+    "answerIndex": 0,
+    "explanation": "Multiplying matrices: Row 1: $3(2) + 1(3) = y \\implies 6 + 3 = y \\implies y = 9$. Row 2: $2(2) + x(3) = 10 \\implies 4 + 3x = 10 \\implies 3x = 6 \\implies x = 2$. Thus, $x=2, y=9$."
+  },
+  {
+    "questionNumber": 50,
+    "question": "If the volume of a cube is (8x10³)cm³. What is the surface area of the cube?",
+    "options": [
+      "2,400cm²",
+      "1,600cm²",
+      "120cm²",
+      "124cm²"
+    ],
+    "answerIndex": 0,
+    "explanation": "Volume $V = L^3 = 8000\\text{ cm}^3 \\implies L = 20\\text{ cm}$. Total Surface Area of a cube $= 6L^2 = 6 \\times (20)^2 = 6 \\times 400 = 2400\\text{ cm}^2$."
+  }
+]

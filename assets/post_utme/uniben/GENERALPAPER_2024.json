@@ -8,8 +8,8 @@
       "40w",
       "80w"
     ],
-    "answerIndex": 3,
-    "explanation": "Null"
+    "answerIndex": 1,
+    "explanation": "Resistance of each lamp R = V²/P = 220²/40 = 1210Ω. Total resistance in series = 2420Ω. Total power P = V²/R = 220²/2420 = 20W."
   },
   {
     "questionNumber": 2,
@@ -21,7 +21,7 @@
       "Thermal capacity"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Thermal capacity is the amount of heat required to raise the temperature of a body by 1°C."
   },
   {
     "questionNumber": 3,
@@ -33,7 +33,7 @@
       "₦40"
     ],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "Power P = IV = 1 x 200 = 200W = 0.2kW. Energy consumed = 0.2 x 24 = 4.8kWh. Cost = 4.8 x 5 = ₦24."
   },
   {
     "questionNumber": 4,
@@ -45,7 +45,7 @@
       "Transformers"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Transformers are used to step down the high voltage from the national grid to the lower voltage required for domestic use."
   },
   {
     "questionNumber": 5,
@@ -57,7 +57,7 @@
       "None of the above is correct"
     ],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "Sound travels with greater ease through a string than in air."
   },
   {
     "questionNumber": 6,
@@ -69,7 +69,7 @@
       "Dew point"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "The dew point is the temperature at which water vapor in the air begins to condense."
   },
   {
     "questionNumber": 7,
@@ -81,7 +81,7 @@
       "4"
     ],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "When an object is placed between two plane mirrors inclined at right angles, three images are formed."
   },
   {
     "questionNumber": 8,
@@ -93,7 +93,7 @@
       "Charles' law"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Charles' law states that the volume of a given mass of gas at constant pressure is proportional to the absolute temperature."
   },
   {
     "questionNumber": 9,
@@ -105,11 +105,11 @@
       "Grease"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Grease does not reduce the surface tension of water; it is hydrophobic and does not mix with water."
   },
   {
     "questionNumber": 10,
-    "question": "A generator is connected to fifteen $40w$ lamps and a musician’s $600w$ amplifier. How much energy is used if the generator runs for $6$ hours?",
+    "question": "A generator is connected to fifteen $40w$ lamps and a musician's $600w$ amplifier. How much energy is used if the generator runs for $6$ hours?",
     "options": [
       "$8.40kwh$",
       "$7.20kwh$",
@@ -117,7 +117,7 @@
       "$6.00kwh$"
     ],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "Total power = (15 x 40) + 600 = 1200W. Energy used = Power x Time = 1200W x 6h = 7200Wh = 7.2kWh."
   },
   {
     "questionNumber": 11,
@@ -129,7 +129,7 @@
       "45"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Let the number of bags be x. Cost price = 2500x. Selling price = 90000. Loss = 20% of cost price = 0.2 * 2500x = 500x. Therefore, selling price = cost price - loss => 90000 = 2500x - 500x => 90000 = 2000x => x = 90000 / 2000 => x = 45."
   },
   {
     "questionNumber": 12,
@@ -141,7 +141,7 @@
       "$3, -7$"
     ],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "Let the first term be a and the common ratio be r. Then, the second term is ar = 21 and the fifth term is ar^4 = 567. Dividing the fifth term by the second term gives r^3 = 567 / 21 = 27, so r = 3. Substituting r back into the second term equation gives a * 3 = 21, so a = 7. Therefore, the first term is 7 and the common ratio is 3."
   },
   {
     "questionNumber": 13,
@@ -153,7 +153,7 @@
       "32%"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Total cost price = 1,250,000 + 350,000 = 1,600,000. Selling price = 2,000,000. Gain = Selling price - Cost price = 2,000,000 - 1,600,000 = 400,000. Percentage gain = (Gain / Cost price) * 100 = (400,000 / 1,600,000) * 100 = 25%. Therefore, the percentage gain is 25%."
   },
   {
     "questionNumber": 14,
@@ -165,7 +165,7 @@
       "$0, 1, 2$"
     ],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "To solve the inequality -2 < 7 - 3x ≤ 10, we can break it into two parts: -2 < 7 - 3x and 7 - 3x ≤ 10. Solving the first part: -2 < 7 - 3x => -9 < -3x => 3 > x. Solving the second part: 7 - 3x ≤ 10 => -3x ≤ 3 => x ≥ -1. Combining both parts: -1 ≤ x < 3. The integral values of x that satisfy this inequality are -1, 0, 1, and 2."
   },
   {
     "questionNumber": 15,
@@ -177,7 +177,7 @@
       "60"
     ],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "Let the number of students who speak both languages be x. Then, the number of students who speak only English is 70 - x, and the number of students who speak only French is 55 - x. The total number of students is (70 - x) + (55 - x) + x = 125 - x. Since the total number of students is 120, we have 125 - x = 120, which gives x = 5. Therefore, the number of students who speak English but not French is 70 - 5 = 65."
   },
   {
     "questionNumber": 16,
@@ -189,7 +189,7 @@
       "4"
     ],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "Let the sides of the triangle be a = y, b = 3y - 1, and c = 3y + 1. Since it is a right-angled triangle, we can use the Pythagorean theorem: a² + b² = c². Substituting the values gives: y² + (3y - 1)² = (3y + 1)². Expanding both sides: y² + (9y² - 6y + 1) = (9y² + 6y + 1). Simplifying gives: y² + 9y² - 6y + 1 = 9y² + 6y + 1. This simplifies to: y² - 12y = 0. Factoring gives: y(y - 12) = 0. Therefore, y = 0 or y = 12. Since y cannot be zero, we have y = 12."
   },
   {
     "questionNumber": 18,
@@ -201,7 +201,7 @@
       "$s < 4$ and $t > 1$"
     ],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "To find the ranges of values for s and t, we can solve the inequalities separately."
   },
   {
     "questionNumber": 19,
@@ -213,7 +213,7 @@
       "$\\{s : s > -2\\} \\; \\{s : s > 6\\}$"
     ],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "To solve the inequality 12 + 4s - s² < 0, we can rewrite it as -s² + 4s + 12 < 0. Multiplying through by -1 (which reverses the inequality) gives s² - 4s - 12 > 0. We can factor this quadratic equation: (s - 6)(s + 2) > 0. The critical points are s = 6 and s = -2. Testing intervals around these points, we find that the solution to the inequality is s < -2 or s > 6. Therefore, the solution set is {s : s < -2} ∪ {s : s > 6}."
   },
   {
     "questionNumber": 20,
@@ -225,7 +225,7 @@
       "11"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "To find the 3rd term of the arithmetic progression (A.P.), we first need to determine the common difference. The 4th term is given as 15, and the first term (a) is 3."
   },
   {
     "questionNumber": 21,
@@ -237,7 +237,7 @@
       "Siblings"
     ],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "Daughters receive one X-chromosome from their father and one X-chromosome from their mother. Therefore, they inherit their X-chromosome from both parents."
   },
   {
     "questionNumber": 22,
@@ -249,7 +249,7 @@
       "Absorbing more water when the fish is about to descend to a lower level"
     ],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "The swim bladder in bony fishes is an internal gas-filled organ that helps the fish maintain buoyancy and adjust its weight when swimming at different levels in the water."
   },
   {
     "questionNumber": 23,
@@ -261,7 +261,7 @@
       "Gregor Mendel"
     ],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "The theory that new organs or characteristics develop in organisms when there is a need for them was postulated by Jean Lamarck. This is known as Lamarckism, which suggests that organisms can pass on traits acquired during their lifetime to their offspring."
   },
   {
     "questionNumber": 24,
@@ -273,7 +273,7 @@
       "Intracellular transport"
     ],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "Ribosomes are the sites of protein synthesis in cells. They read the genetic information from mRNA and assemble the amino acids into proteins."
   },
   {
     "questionNumber": 25,
@@ -285,7 +285,7 @@
       "It is a reservoir of energy for the cell"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "The nucleus of a cell does not serve as a reservoir of energy. Its primary functions include controlling the life processes of the cell, translating genetic information for protein synthesis, and storing hereditary information in the form of DNA."
   },
   {
     "questionNumber": 26,
@@ -297,7 +297,7 @@
       "Mesophytes"
     ],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "Xerophytes are plants that are adapted to grow in dry environments with low water availability. They have specialized features such as thick cuticles, reduced leaf surface area, and deep root systems to minimize water loss and maximize water uptake."
   },
   {
     "questionNumber": 27,
@@ -309,7 +309,7 @@
       "His weight would increase appreciably"
     ],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "When the pancreas is removed, the body loses its ability to produce insulin and glucagon, which are hormones that regulate blood sugar levels. As a result, the level of blood sugar would increase."
   },
   {
     "questionNumber": 28,
@@ -321,7 +321,7 @@
       "Ovum"
     ],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "The hereditary factor of the material for inheritance is the gene. Genes are the units of heredity that are passed from parents to offspring and determine the traits of an organism."
   },
   {
     "questionNumber": 29,
@@ -333,7 +333,7 @@
       "Genotype"
     ],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "The random way genes recombine during meiosis and fertilization leads to genetic variation."
   },
   {
     "questionNumber": 30,
@@ -345,7 +345,7 @@
       "Flame cell"
     ],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "Blood is not an excretory structure; it is a transport medium that carries waste products to excretory organs for elimination from the body."
   },
   {
     "questionNumber": 31,
@@ -357,7 +357,7 @@
       "$CHF_3$"
     ],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "The molecular formula of a common organic laboratory anesthetic is $CHCl_3$, which is chloroform."
   },
   {
     "questionNumber": 32,
@@ -369,7 +369,7 @@
       "An ionic bond"
     ],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "Organic molecules with the suffix-ene are unsaturated hydrocarbons that have a double bond."
   },
   {
     "questionNumber": 33,
@@ -381,7 +381,7 @@
       "$CO$"
     ],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "Copper metal dissolves in concentrated trioxonitrate (V) acid with the resultant evolution of nitrogen dioxide ($NO_2$)."
   },
   {
     "questionNumber": 34,
@@ -393,7 +393,7 @@
       "$1.4atm$"
     ],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "To find the partial pressure of oxygen, we first need to calculate the number of moles of oxygen and nitrogen. The molar mass of oxygen (O2) is 32 g/mol, and the molar mass of nitrogen"
   },
   {
     "questionNumber": 35,
@@ -405,7 +405,7 @@
       "Microbiological activity results in the production of organic acids within it"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Palm wine turns sour with time because microbiological activity results in the production of organic acids within it."
   },
   {
     "questionNumber": 36,
@@ -417,7 +417,7 @@
       "Tollen's reagent"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Alkanals can be differentiated from alkanones by reaction with Tollen's reagent."
   },
   {
     "questionNumber": 37,
@@ -429,7 +429,7 @@
       "Manufacture of tetraoxosulphate(VI) acid"
     ],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "The coating of steel to prevent rusting is not a use of sulphur."
   },
   {
     "questionNumber": 38,
@@ -441,7 +441,7 @@
       "Benzene"
     ],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "Catalytic hydrogenation of benzene results in the formation of cyclohexane, a saturated hydrocarbon."
   },
   {
     "questionNumber": 39,
@@ -453,7 +453,7 @@
       "$NaClO$"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "In $NaClO$, the oxidation number of chlorine is +1."
   },
   {
     "questionNumber": 40,
@@ -465,6 +465,6 @@
       "$SP_2d$ hybridized"
     ],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "In ethane, each carbon atom is bonded to three hydrogen atoms and one other carbon atom, resulting in a tetrahedral geometry. This requires $sp^3$ hybridization."
   }
 ]

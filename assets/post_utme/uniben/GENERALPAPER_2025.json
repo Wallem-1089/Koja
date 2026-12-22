@@ -9,7 +9,7 @@
       "Silver chloride"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Silver chloride is not acidic."
   },
   {
     "questionNumber": 12,
@@ -21,7 +21,7 @@
       "M is the most acidic soltion"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "The pH scale ranges from 0 to 14, with lower values indicating higher acidity. Therefore, solution M with a pH of 4 is the most acidic among the given options."
   },
   {
     "questionNumber": 13,
@@ -33,7 +33,7 @@
       "Calcium"
     ],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "Iron has the least tendency to form positive ions compared to Aluminum, Sodium, and Calcium. This is because Iron is a transition metal with a higher ionization energy and a more stable electron configuration, making it less likely to lose electrons and form positive ions."
   },
   {
     "questionNumber": 14,
@@ -45,7 +45,7 @@
       "1 sigma bond and 2 pi bonds"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "A triple bond consists of one sigma bond and two pi bonds. The sigma bond is formed by the head-on overlap of atomic orbitals, while the two pi bonds are formed by the side-to-side overlap of p orbitals."
   },
   {
     "questionNumber": 15,
@@ -57,7 +57,7 @@
       "in solution always give a negative reading in a polarimeter"
     ],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "An optically active compound is one that can rotate the plane of polarized light when in solution. This property arises from the presence of chiral centers (asymmetric carbon atoms) in the molecule, which causes the compound to exist in two non-superimposable mirror image forms (enantiomers). The direction and degree of rotation depend on the specific enantiomer and its concentration."
   },
   {
     "questionNumber": 16,
@@ -69,7 +69,7 @@
       "optical isomers"
     ],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "A mixture of equal portions of two enantiomers is best described as a racemate. A racemate, or racemic mixture, contains equal amounts of both enantiomers of a chiral molecule, resulting in no net optical activity because the rotations caused by each enantiomer cancel each other out."
   },
   {
     "questionNumber": 17,
@@ -93,19 +93,19 @@
       "hydrophilicity"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Hydrophilicity is not a property associated with carbon."
   },
   {
     "questionNumber": 19,
     "question": "Which of the following will be IR active?",
     "options": [
-      "$–C≡N$",
+      "$-C≡N$",
       "$CH_2=CH_2$",
       "O_2",
       "$H_2$"
     ],
     "answerIndex": 0,
-    "explanation": "The cyanide group ($–C≡N$) is IR active due to the change in dipole moment during vibration."
+    "explanation": "The cyanide group ($-C≡N$) is IR active due to the change in dipole moment during vibration."
   },
   {
     "questionNumber": 20,
@@ -117,7 +117,7 @@
       "none of the above"
     ],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "The azimuthal quantum number (l) describes the sub-energy level (or subshell) in an atom, which determines the shape of the orbital."
   },
   {
     "questionNumber": 21,
@@ -153,7 +153,7 @@
       "Mitochondria"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "Mitochondria are not present in the nucleus; they are separate organelles found in the cytoplasm of eukaryotic cells."
   },
   {
     "questionNumber": 24,
@@ -165,7 +165,7 @@
       "formation of a triploid endosperm"
     ],
     "answerIndex": 3,
-    "explanation": "Null"
+    "explanation": "The formation of a triploid endosperm is a characteristic of angiosperms, but not of Gnetophyta."
   },
   {
     "questionNumber": 25,
@@ -213,7 +213,7 @@
       "sorus"
     ],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "The gametophyte generation in true ferns is represented by the prothallus, which is a small, heart-shaped, and photosynthetic structure that produces gametes."
   },
   {
     "questionNumber": 29,
@@ -225,7 +225,7 @@
       "Mnium-Bryophyte"
     ],
     "answerIndex": 2,
-    "explanation": "Null"
+    "explanation": "Salvinia is a genus of aquatic ferns, which are pteridophytes, not bryophytes."
   },
   {
     "questionNumber": 30,
@@ -237,7 +237,7 @@
       "developmental stages of most mosses"
     ],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "Paraphyses are sterile absorptive structures intermixed with gametangia in most mosses."
   },
   {
     "questionNumber": 31,
@@ -249,7 +249,7 @@
       "Principal focus, real and erect"
     ],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "When an object is at infinity to the pole of a concave mirror, the rays of light coming from the object are parallel to the principal axis. These parallel rays converge at the principal focus of the mirror, forming a real and diminished image."
   },
   {
     "questionNumber": 32,
@@ -261,7 +261,7 @@
       "80cm"
     ],
     "answerIndex": 1,
-    "explanation": "Null"
+    "explanation": "Using the mirror formula: 1/f = 1/v + 1/u, where f is the focal length, v is the image distance, and u is the object distance. Given f = 20cm and v = 10cm (since the image is Vz the side of the object), we can rearrange the formula to find u: 1/u = 1/f - 1/v = 1/20 - 1/10 = (1 - 2)/20 = -1/20. Therefore, u = -20cm, indicating that the object is located 40cm from the mirror on the same side as the object."
   },
   {
     "questionNumber": 33,
@@ -285,7 +285,7 @@
       "15km"
     ],
     "answerIndex": 0,
-    "explanation": "Null"
+    "explanation": "To find the distance traveled after the brakes were applied, we can use the formula for distance under uniform acceleration:  s = ut + $\\frac{1}{2}at^2 $, where  u is the initial speed, t  is the time, and  a is the acceleration."
   },
   {
     "questionNumber": 35,
